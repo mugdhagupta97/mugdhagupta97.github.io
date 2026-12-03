@@ -1,3 +1,21 @@
+/* self-hosted fonts (OFL), subset to Latin */
+@font-face{font-family:'Lexend';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Lexend-400.woff) format('woff')}
+@font-face{font-family:'Lexend';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/Lexend-600.woff) format('woff')}
+@font-face{font-family:'Lexend';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/Lexend-600.woff) format('woff')}
+@font-face{font-family:'Roboto';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Roboto-400.woff) format('woff')}
+@font-face{font-family:'Roboto';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/Roboto-500.woff) format('woff')}
+@font-face{font-family:'Roboto';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/Roboto-700.woff) format('woff')}
+@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/SourceSans3-400.woff) format('woff')}
+@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/SourceSans3-600.woff) format('woff')}
+@font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Inter-400.woff) format('woff')}
+@font-face{font-family:'Inter';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/Inter-600.woff) format('woff')}
+@font-face{font-family:'Outfit';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Outfit-400.woff) format('woff')}
+@font-face{font-family:'Outfit';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/Outfit-600.woff) format('woff')}
+@font-face{font-family:'Barlow Condensed';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/BarlowCondensed-500.woff) format('woff')}
+@font-face{font-family:'Barlow Condensed';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/BarlowCondensed-600.woff) format('woff')}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/BarlowCondensed-600.woff) format('woff')}
+@font-face{font-family:'PT Serif';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/PTSerif-700.woff) format('woff')}
+@font-face{font-family:'Roboto';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/Roboto-Italic-400.woff) format('woff')}
 /* Mugdha Gupta portfolio — rebuilt to match the UXfolio layout (12-col grid, 1188px at 1440px) */
 :root{
   --side:126px; --gap:48px; --line:#E1E1E1;
@@ -6,7 +24,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:#000;font:400 16px/1.47 var(--bf);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:#fff;color:#1d1d1f;font:400 17px/1.6 var(--bf);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 figure{margin:0}
@@ -26,7 +44,7 @@ ul,ol{margin:0 0 17.5px;padding-left:1.3em}
 li{margin:0 0 6px}
 li p{margin:0}
 .col > :last-child,.card > :last-child,.acc-body > :last-child{margin-bottom:0}
-.page-favio p,.page-favio li{font-size:20px;line-height:1.41}
+.page-favio p,.page-favio li{font-size:18px;line-height:1.6}
 .page-guided-run h1,.page-guided-run h2,.page-guided-run h3,.page-guided-run h4{letter-spacing:0}
 
 /* grid */
@@ -34,7 +52,7 @@ li p{margin:0}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:32px}
 .col{grid-column:var(--s,1)/var(--e,13);min-width:0}
 .v-middle{align-self:center}.v-top{align-self:start}.v-bottom{align-self:end}
-.sec{padding:60px 0;position:relative}
+.sec{padding:56px 0;position:relative}
 main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 .media img{width:100%}
 .col > .media + *,.col > .video + *{margin-top:28px}
@@ -231,7 +249,6 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 /* responsive */
 @media (max-width:1199px){:root{--side:48px;--gap:24px}}
 @media (max-width:900px){
-  :root{--side:20px}
   .navbar{border-radius:28px;padding:8px 8px 8px 20px}
   .burger{display:block}
   .navbar nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:0;padding:8px 12px 12px}
@@ -271,3 +288,51 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 #s-8008d8 .media img{width:100%;height:100%;object-fit:contain}
 /* headings that were bolded inside the editor shouldn't go heavier than the theme weight */
 .page-favio :is(h1,h2,h3,h4,h5) :is(strong,b){font-weight:inherit}
+
+/* ---- readability & hierarchy pass ---- */
+h1,h2,h3,h4,h5,h6{color:#000}
+.col > p,.col > ul,.col > ol,.card p,.acc-body p{max-width:72ch}
+.col > p[style*="center"],.col > h2[style*="center"],.col > h3[style*="center"],.col > h4[style*="center"]{margin-inline:auto}
+.col > p[style*="center"]{max-width:68ch}
+.sec-general .col > h3,.sec-columns .col > h3,.sec-general .col > h4,.sec-columns .col > h4{margin-top:0}
+/* meta columns: Role / Output / Timeframe */
+.meta h2,.meta h3,.meta h4,.meta-cards h2,.meta-cards h3,.meta-cards h4{font:600 12.5px/1.4 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:#6e6e73;margin:0 0 6px}
+.meta p{font-size:17px;font-weight:500;color:#111;margin:0 0 22px}
+.meta-cards .card p{font-size:18px;font-weight:500;color:#111}
+.meta-cards .card{padding:26px 28px}
+.meta-cards .card strong{font-weight:inherit}
+/* case hero breathing room */
+.crumb{position:absolute;left:0;right:0;top:110px;z-index:5;font:500 14px/1 var(--ui)}
+.crumb a{color:#6e6e73;text-decoration:none}
+.crumb a:hover{color:#000}
+.sec-mainheader{padding-top:160px}
+.mh-center .mh-text .mh-h1{margin-bottom:.15em}
+#s-3f8003{padding-bottom:40px}
+#s-3f8003 + * {}
+/* home */
+.hero-loc{font:400 16px/1.5 var(--ui);color:#55575c;margin:-8px auto 26px}
+.sec-head{text-align:center;margin-bottom:44px}
+.sec-head h2{font-size:clamp(28px,3vw,36px);margin-bottom:8px}
+.sec-head p{color:#55575c;font:400 17px/1.5 var(--ui);margin:0}
+.p-tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.p-tags span{font:500 13px/1 var(--ui);color:#3a3a3c;background:#F2F2F4;border-radius:999px;padding:7px 12px}
+.flip{color:#5f6064}
+@media (max-width:900px){
+  :root{--side:24px}
+  .sec{padding:40px 0}
+  .sec-mainheader{padding-top:140px}
+  .crumb{top:100px}
+  body{font-size:16px}
+  .pgrid{gap:40px}
+}
+@media (min-width:601px) and (max-width:900px){:root{--side:40px}}
+
+.mh-text .mh-p{line-height:1.55;max-width:46ch}
+#s-3f8003 .mh-p{font-weight:400}
+.page-favio .crumb a{color:#0b3d27}
+@media (max-width:900px){
+  .meta-cards .card{grid-column:span 4;padding:16px 12px}
+  .meta-cards .card p{font-size:14px}
+  .meta-cards h4,.meta-cards h2{font-size:10.5px}
+  .meta-cards{column-gap:10px}
+}
