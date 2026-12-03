@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guided Run Design – Mugdha Gupta</title>
+<meta name="description" content="A personal project: a smartwatch guided run that coaches you with a quick look or a buzz, shaped over three iterations with runners.">
+<meta property="og:title" content="Guided Run Design – Mugdha Gupta">
+<meta property="og:description" content="A personal project: a smartwatch guided run that coaches you with a quick look or a buzz, shaped over three iterations with runners.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>:root{--accent:#FFB224}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="../index.html" aria-label="Mugdha Gupta, home">Mugdha Gupta<span class="dot">.</span></a>
+    <nav aria-label="Main">
+      <a href="../index.html#work" data-nav="work">Work</a>
+      <a href="../about.html" data-nav="about">About</a>
+      <a href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener">Other work</a>
+      <a class="nav-cta" href="../resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero" style="--on:#2A1E00">
+  <div class="wrap case-hero-inner">
+    <div class="case-hero-text reveal">
+      <p class="eyebrow">Smartwatch · Personal project</p>
+      <h1>Guided Run Design</h1>
+      <p class="lede">A personal project: a smartwatch guided run that coaches you with a quick look or a buzz, shaped over three iterations with runners.</p>
+    </div>
+    <div class="case-hero-img reveal"><img src="../img/watchpng-c270e3.webp" alt="Guided Run Design preview" width="776" height="776"></div>
+  </div>
+</section>
+
+<section class="wrap reveal multi meta-right" style="--tmpl:65fr 35fr"><div class="col"><h2>Why I started this project</h2><p>I’m a runner, and so are most of my friends. Guided runs on a watch often mean squinting at numbers or buzzing you don’t understand.</p><h2>Iteration 1</h2><p>It looked finished on my laptop, but on a moving wrist the alerts were too wordy, Pause sat under your thumb and heart rate was hidden.</p></div><div class="col"><h2>Role</h2><p>Product designer (solo)</p><h2>Project</h2><p>Personal project</p><h2>Platform</h2><p>Smartwatch and phone</p></div></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/iteration-1-175047.webp" alt="" width="2232" height="680" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal multi" style="--tmpl:50fr 50fr"><div class="col"><h3>What runners told me</h3><ul><li><p>Too many numbers on one screen</p></li><li><p>Pause was easy to hit by accident</p></li><li><p>Heart rate was hidden</p></li><li><p>Labels were too small</p></li><li><p>Alerts had too much text</p></li></ul></div><div class="col"><h3>Iteration 2: what I changed</h3><ul><li><p>Pace became the one big number</p></li><li><p>Controls moved one swipe away</p></li><li><p>Heart rate is back on the main screen</p></li><li><p>Bigger labels with their own colour</p></li><li><p>Each alert is a colour, a word and a buzz</p></li></ul></div></section>
+<section class="wrap reveal prose"><h2>Talking to more runners</h2><p>I checked the feedback against real runs at One Run Club in Vancouver and looked at how Apple Watch, Garmin, Runna and Nike coach runners.</p></section>
+<section class="wrap reveal"><div class="carousel" data-carousel><div class="carousel-track"><figure class="shot"><img src="../img/personas-169-5356ca.webp" alt="Screen design displayed in a mockup" width="2880" height="1620" loading="lazy" data-zoom></figure><figure class="shot"><img src="../img/competitors-169-fa426a.webp" alt="Screen design displayed in a mockup" width="2880" height="1620" loading="lazy" data-zoom></figure></div><div class="carousel-ui"><button type="button" class="cbtn" data-prev aria-label="Previous image">←</button><span class="ccount" data-count></span><button type="button" class="cbtn" data-next aria-label="Next image">→</button></div></div></section>
+<section class="wrap reveal multi" style="--tmpl:55fr 45fr"><div class="col"><figure class="shot"><img src="../img/guided-run-watch-fb935b.webp" alt="" width="1440" height="1440" loading="lazy" data-zoom></figure></div><div class="col"><h2>Key takeaways</h2><ul><li><p>Fewer, clearer alerts</p></li><li><p>The time always visible</p></li><li><p>Heart rate at a glance</p></li><li><p>Runners set their own pace range</p></li><li><p>A way to stop coaching</p></li><li><p>Encouragement when you’re on pace</p></li></ul></div></section>
+<section class="wrap reveal prose"><h2>User flow and information architecture</h2><p>Setup and review live on the phone; the watch only shows what you need mid-run.</p></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/user-flow-dbc46b.webp" alt="" width="2480" height="1520" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/information-architecture-299211.webp" alt="" width="1120" height="1520" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal prose"><h2>Alert system</h2><p>Colour changes right away; a buzz only comes if you’re still off pace after 20 seconds. Heart rate always comes first.</p></section>
+<section class="wrap reveal"><div class="cards" style="--cols:3"><div class="card"><h2>Long + short pulse</h2><p>Every kilometre, along with your km time on screen.</p></div><div class="card"><h2>Two taps</h2><p>You’ve been off your pace for 20 seconds.</p></div><div class="card"><h2>Heartbeat</h2><p>Your heart rate went over your limit.</p></div></div></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/alert-system-da0e29.webp" alt="" width="1920" height="769" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/haptics-007046.webp" alt="" width="1920" height="1698" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/wireframes-78cbdf.webp" alt="" width="1920" height="825" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal multi" style="--tmpl:50fr 50fr"><div class="col"><h2>Design system</h2><p>Bright status colours that stay readable in sunlight, and Barlow Condensed so big numbers fit a small screen.</p></div><div class="col"><h2>Components and hierarchy</h2><p>Pace is the hero number, with time above and heart rate below. The ring shows progress to 5K.</p></div></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/design-system-c024bc.webp" alt="" width="1344" height="2880" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal prose"><h2>Iteration 3: testing and trade-offs</h2><p>A blur test confirmed pace reads first. Usability testing led to black text on amber, a smaller zone bar beside heart rate and controls on their own screen.</p><p><strong>Trade-offs:</strong> pace got slightly smaller to fit the time, and the 20-second delay means a short hill won’t trigger a nudge.</p></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/glance-test-d4622c.webp" alt="" width="1920" height="827" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/usability-test-7553bf.webp" alt="" width="1920" height="1491" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal multi" style="--tmpl:0fr 100fr"><div class="col"><p><a class="btn" href="https://www.figma.com/proto/xEYaxkAfGa6emSPfGu1TeE/Vitalist-redesign?node-id=89-4706&starting-point-node-id=89%3A4706&t=ZLFB2odaJaiXwpkw-1" target="_blank" rel="noopener">Prototype <span aria-hidden="true">↗</span></a></p></div><div class="col"><h2>Final screens</h2><p>The full run on the watch, with setup and summary on the phone.</p></div></section>
+<section class="wrap reveal"><figure class="shot"><img src="../img/final-screens-0b1128.webp" alt="" width="2340" height="900" loading="lazy" data-zoom></figure></section>
+<section class="wrap reveal"><div class="gallery phones" style="--cols:2"><figure class="shot"><img src="../img/setup-screen-a6ff39.webp" alt="Image gallery item" width="764" height="2095" loading="lazy" data-zoom></figure><figure class="shot"><img src="../img/summary-screen-d2ed73.webp" alt="Image gallery item" width="583" height="2555" loading="lazy" data-zoom></figure></div></section>
+<section class="wrap reveal prose"><h2>Reflection</h2><p>Every iteration changed after someone new tried it. A runner said the heartbeat icon looked like six nudges, so I redrew it like a real heartbeat. The haptics took the most work: each vibration had to earn its place.</p><h2>Next steps</h2><p>Test on a real watch during a real run. Thank you to my runner friends who tested every iteration with me.</p></section>
+<section class="wrap next reveal">
+  <a class="next-card" href="graffix.html" style="--accent:#E43D37">
+    <span class="eyebrow">Next project</span>
+    <span class="next-title">Graffix <span aria-hidden="true">→</span></span>
+    <span class="next-sub">Let’s explore local creativity</span>
+  </a>
+</section>
+</main>
+<footer class="footer reveal" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Let’s connect</p>
+    <h2 class="foot-title">Have a project or a role in mind?</h2>
+    <a class="mail" href="mailto:mugdhagupta97@gmail.com">mugdhagupta97@gmail.com</a>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/mugdhagupta7/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.instagram.com/the_wild.flower/" target="_blank" rel="noopener">Instagram</a>
+      <a href="../resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+    <p class="small">© 2026 Mugdha Gupta · Vancouver, BC</p>
+  </div>
+</footer>
+<div class="lightbox" hidden><button type="button" class="lb-close" aria-label="Close image">×</button><img alt=""></div>
+<script src="../site.js" defer></script>
+</body>
+</html>
