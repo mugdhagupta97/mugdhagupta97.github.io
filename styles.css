@@ -132,11 +132,16 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 /* galleries */
 .gal-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:48px;align-items:start}
 .gal-phones{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:43px;justify-items:center;align-items:start}
-.phone{position:relative;width:100%;max-width:320px;aspect-ratio:9/19.3;background:#0d0d0d;border-radius:15%/7%;padding:5.2%;box-shadow:0 0 0 1.5px #3a3a3a inset,0 24px 40px -24px rgba(0,0,0,.45)}
-.phone::after{content:"";position:absolute;top:3.6%;left:50%;width:28%;height:2.8%;background:#000;border-radius:999px;transform:translateX(-50%)}
-.phone-screen{width:100%;height:100%;border-radius:11%/5.2%;overflow:hidden;background:#fff}
+/* iPhone mockup: thin bezel with a light edge stroke, side buttons, dynamic island inside the screen */
+.phone{position:relative;width:100%;max-width:300px;aspect-ratio:71.5/147;border-radius:16.5%/8%;background:#1b1b1d;
+  box-shadow:inset 0 0 0 1.5px #5a5a5e,inset 0 0 0 3px #2b2b2e,0 22px 40px -26px rgba(0,0,0,.55)}
+.phone-screen{position:absolute;inset:1.9% 4%;border-radius:12.5%/6%;overflow:hidden;background:#fff}
 .phone-screen img{width:100%;height:100%;object-fit:cover;object-position:top}
-.gal-phones[style*="--n:3"] .phone{max-width:320px}
+.island{position:absolute;top:2%;left:50%;width:31%;height:3.6%;background:#000;border-radius:999px;transform:translateX(-50%)}
+.pbtn{position:absolute;left:-1.4%;top:15%;width:1.6%;height:25%;border-radius:3px 0 0 3px;
+  background:linear-gradient(#2b2b2e 0 14%,transparent 14% 30%,#2b2b2e 30% 62%,transparent 62% 70%,#2b2b2e 70%)}
+.phone::after{content:"";position:absolute;right:-1.4%;top:25%;width:1.6%;height:13%;border-radius:0 3px 3px 0;background:#2b2b2e}
+.gal-phones .phone{max-width:300px}
 
 [data-slider]{position:relative}
 [data-slider] .track{display:flex;transition:transform .6s cubic-bezier(.22,.61,.36,1);will-change:transform}
@@ -163,7 +168,7 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 
 .slider{overflow:hidden}
 .slider .slide{flex:0 0 100%;display:flex;justify-content:center}
-.phone-slider .phone{max-width:240px}
+.phone-slider .phone{max-width:230px}
 .slider.wide .slide img{width:calc(100% * 8 / 12 + 48px * -4 / 12);width:min(776px,100%)}
 .slider.wide .slide img.fit{aspect-ratio:var(--ratio);object-fit:cover}
 
@@ -188,12 +193,19 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 .cform input:focus,.cform textarea:focus{outline:2px solid #000;outline-offset:0;border-color:#000}
 .cform .ubtn{justify-self:start}
 
+/* framed UI screenshots */
+.media.framed{border:1px solid #E3E3E3;border-radius:20px;padding:14px;background:#fff;box-shadow:0 14px 30px -22px rgba(0,0,0,.3)}
+.media.framed img{border-radius:10px}
+.ubtn.ghost{background:#fff;color:#000;box-shadow:inset 0 0 0 1.5px #000}
+.ubtn.ghost:hover{background:#000;color:#fff}
+#s-be8f71 .actions{justify-content:center}
+
 /* related + footer */
 .related{padding:60px 0 0;text-align:center}
 .related h2{margin-bottom:32px}
 .rel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,316px));justify-content:center;gap:48px}
 .rel{display:block;text-decoration:none;color:#000}
-.rel-img{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden}
+.rel-img{display:block;aspect-ratio:1;border-radius:8px;overflow:hidden}
 .rel-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .rel:hover .rel-img img{transform:scale(1.05)}
 .rel-title{display:block;font:600 24px/1.3 var(--hf);margin-top:16px}
@@ -233,6 +245,7 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
   .mh-media img{max-height:460px}
   #s-19a5b0 .mh-text{padding-bottom:0}
   .gal-grid{grid-template-columns:1fr;gap:24px}
+  .media.framed{max-width:380px;margin-inline:auto}
   .gal-phones{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .rel-grid{grid-template-columns:1fr;max-width:360px;margin-inline:auto;gap:32px}
   .mq-item,.mq-arrow{font-size:26px}

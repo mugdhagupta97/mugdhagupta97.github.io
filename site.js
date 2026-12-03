@@ -81,67 +81,72 @@
     location.href = `mailto:${to}?subject=${encodeURIComponent('Hello from your portfolio')}&body=${encodeURIComponent(body)}`;
   }));
 
-  /* home: interactive dot grid (dots darken near the cursor, fast moves and clicks push them) */
+  /* home: dot grid matched to UXfolio's (2px dots on a 20px grid, #E1E1E1 → black near the cursor,
+     fast moves and clicks push dots away, then they spring back over ~1.5s) */
   const cv = document.querySelector('.dotgrid');
   if (cv) {
     const ctx = cv.getContext('2d');
-    const GAP = 20, R = 1.3, PROX = 130, SHOCK = 220;
-    const base = [205, 205, 205], act = [0, 0, 0];
-    let dots = [], W = 0, H = 0, dpr = 1, running = false;
+    const GAP = 20, R = 1, PROX = 150, SPEED = 100, SHOCK = 250, SHOCK_K = 5, RET = 1500;
+    const base = [225, 225, 225], act = [9, 9, 9];
+    let dots = [], W = 0, H = 0, running = false;
     const m = { x: -1e4, y: -1e4, lx: 0, ly: 0, lt: 0 };
+    const elastic = p => p >= 1 ? 1 : Math.pow(2, -10 * p) * Math.sin((p * 10 - 0.75) * (2 * Math.PI / 3)) + 1;
     function build() {
-      const r = cv.getBoundingClientRect();
-      dpr = Math.min(2, devicePixelRatio || 1);
+      const r = cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
       W = r.width; H = r.height;
       cv.width = W * dpr; cv.height = H * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       dots = [];
-      const cols = Math.floor(W / GAP), rows = Math.floor(H / GAP);
+      const cols = Math.floor((W + GAP) / GAP), rows = Math.floor((H + GAP) / GAP);
       const ox = (W - (cols - 1) * GAP) / 2, oy = (H - (rows - 1) * GAP) / 2;
       for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++)
-        dots.push({ x: ox + x * GAP, y: oy + y * GAP, dx: 0, dy: 0, vx: 0, vy: 0 });
+        dots.push({ x: ox + x * GAP, y: oy + y * GAP, fx: 0, fy: 0, t0: -1 });
     }
-    function push(px, py, radius, strength) {
-      if (reduce) return;
-      for (const d of dots) {
-        const ex = d.x - px, ey = d.y - py, dist = Math.hypot(ex, ey);
-        if (dist < radius && dist > 0) {
-          const f = (1 - dist / radius) * strength;
-          d.vx += ex / dist * f; d.vy += ey / dist * f;
-        }
-      }
+    function kick(d, fx, fy) { if (reduce) return; d.fx = fx; d.fy = fy; d.t0 = performance.now(); }
+    function offset(d, now) {
+      if (d.t0 < 0) return [0, 0];
+      const t = now - d.t0, OUT = 180;
+      if (t < OUT) { const k = 1 - Math.pow(1 - t / OUT, 3); return [d.fx * k, d.fy * k]; }
+      const p = (t - OUT) / RET;
+      if (p >= 1) { d.t0 = -1; return [0, 0]; }
+      const k = 1 - elastic(p); return [d.fx * k, d.fy * k];
     }
-    function frame() {
+    function frame(now) {
       ctx.clearRect(0, 0, W, H);
       for (const d of dots) {
-        d.vx += -d.dx * 0.06; d.vy += -d.dy * 0.06;   // spring back home
-        d.vx *= 0.82; d.vy *= 0.82;                    // damping
-        d.dx += d.vx; d.dy += d.vy;
-        const x = d.x + d.dx, y = d.y + d.dy;
-        const dist = Math.hypot(x - m.x, y - m.y);
+        const [ox, oy] = offset(d, now);
+        const x = d.x + ox, y = d.y + oy;
+        const dist = Math.hypot(d.x - m.x, d.y - m.y);
         let c = base;
-        if (dist < PROX) {
-          const t = 1 - dist / PROX;
-          c = base.map((v, k) => Math.round(v + (act[k] - v) * t));
-        }
+        if (dist < PROX) { const t = 1 - dist / PROX; c = base.map((v, k) => Math.round(v + (act[k] - v) * t)); }
         ctx.fillStyle = `rgb(${c[0]},${c[1]},${c[2]})`;
         ctx.beginPath(); ctx.arc(x, y, R, 0, 6.2832); ctx.fill();
       }
       if (running) requestAnimationFrame(frame);
     }
-    const host = cv.parentElement;
-    host.addEventListener('pointermove', e => {
+    addEventListener('pointermove', e => {
       const r = cv.getBoundingClientRect();
       const x = e.clientX - r.left, y = e.clientY - r.top, now = performance.now();
       const dt = Math.max(1, now - m.lt);
-      const speed = Math.hypot(x - m.lx, y - m.ly) / dt * 1000;
-      if (speed > 900 && m.lt) push(x, y, PROX, Math.min(9, speed / 450));
-      m.x = x; m.y = y; m.lx = x; m.ly = y; m.lt = now;
-    });
-    host.addEventListener('pointerleave', () => { m.x = m.y = -1e4; });
-    host.addEventListener('click', e => {
-      const r = cv.getBoundingClientRect();
-      push(e.clientX - r.left, e.clientY - r.top, SHOCK, 7);
+      const vx = (x - m.lx) / dt * 1000, vy = (y - m.ly) / dt * 1000;
+      const speed = Math.min(5000, Math.hypot(vx, vy));
+      m.lx = x; m.ly = y; m.lt = now;
+      if (y < 0 || y > H) { m.x = m.y = -1e4; return; }
+      m.x = x; m.y = y;
+      if (speed > SPEED) for (const d of dots) {
+        const dist = Math.hypot(d.x - x, d.y - y);
+        if (dist < PROX && d.t0 < 0) {
+          const k = Math.min(1, speed / 5000);
+          kick(d, (d.x - x) * 0.35 + vx * 0.005 * k * 10, (d.y - y) * 0.35 + vy * 0.005 * k * 10);
+        }
+      }
+    }, { passive: true });
+    cv.parentElement.addEventListener('click', e => {
+      const r = cv.getBoundingClientRect(), cx = e.clientX - r.left, cy = e.clientY - r.top;
+      for (const d of dots) {
+        const dist = Math.hypot(d.x - cx, d.y - cy);
+        if (dist < SHOCK) { const f = Math.max(0, 1 - dist / SHOCK); kick(d, (d.x - cx) * SHOCK_K * f * 0.2, (d.y - cy) * SHOCK_K * f * 0.2); }
+      }
     });
     build();
     new ResizeObserver(build).observe(cv);
