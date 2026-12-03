@@ -77,12 +77,20 @@ main > section.case-hero,main > section.hero{margin-top:0}
 .project:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 .tag{font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--soft);white-space:nowrap}
 
-/* case hero */
-.case-hero{background:var(--accent);color:var(--on);padding:clamp(48px,7vw,96px) 0;overflow:hidden}
-.case-hero .eyebrow{color:inherit;opacity:.8}
-.case-hero .lede{color:inherit;opacity:.92}
+/* case hero: original UXfolio layout on page background */
+.case-hero{padding:clamp(40px,6vw,88px) 0 clamp(24px,4vw,48px)}
 .case-hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
-.case-hero-img img{max-height:520px;width:auto;margin-inline:auto}
+.case-hero h1{font-size:clamp(56px,8vw,96px);line-height:1;margin-bottom:.25em}
+.case-sub{font-size:clamp(20px,2.4vw,34px);line-height:1.3;color:var(--ink);margin-bottom:18px;max-width:560px}
+.case-favio .case-sub,.case-guided-run .case-sub{font-size:clamp(17px,1.5vw,20px);line-height:1.6;font-family:Inter,sans-serif}
+.case-sprout .case-sub,.case-graffix .case-sub{font-family:var(--display);font-weight:400}
+.case-tag{font:600 13px/1.4 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+.case-hero-img img{max-height:560px;width:auto;margin-inline:auto}
+.case-hero.centered .case-hero-inner{grid-template-columns:1fr;text-align:center}
+.case-hero.centered .case-sub{margin-inline:auto}
+.case-hero.centered h1{font-size:clamp(44px,5vw,60px)}
+.case-hero.centered .case-hero-img img{max-height:none;width:100%}
+.case-guided-run h1,.case-guided-run h2,.case-guided-run h3,.case-guided-run h4{letter-spacing:0}
 
 /* content blocks */
 .multi{display:grid;grid-template-columns:var(--tmpl);gap:clamp(24px,4vw,56px);align-items:start}
@@ -100,7 +108,7 @@ section > .shot img{width:auto;max-width:100%;max-height:88vh;margin-inline:auto
 .gallery{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:20px;align-items:start}
 .gallery .shot{margin:0}
 .gallery.phones{max-width:1000px;margin-inline:auto}
-.video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000}
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#fff}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .divider{border-top:1px solid var(--line);padding-top:28px}
 .split{display:grid;grid-template-columns:1fr 2fr;gap:clamp(24px,4vw,56px)}
@@ -131,14 +139,13 @@ details[open] summary::after{transform:rotate(45deg)}
 .cbtn:hover{background:var(--ink);color:#fff}
 .ccount{font-size:14px;color:var(--muted);min-width:48px;text-align:center}
 
-/* next */
-.next-card{display:block;text-decoration:none;background:var(--accent);border-radius:28px;padding:clamp(28px,5vw,56px);transition:transform .3s}
-.next-card:hover{transform:translateY(-4px)}
-.next-card .eyebrow{color:inherit;opacity:.75}
-.next-title{display:block;font:700 clamp(32px,5vw,56px)/1.05 var(--display);letter-spacing:-.02em;margin:4px 0}
-.next-title span{display:inline-block;transition:transform .3s}
-.next-card:hover .next-title span{transform:translateX(8px)}
-.next-sub{opacity:.85}
+/* more projects */
+.more h2{margin-bottom:24px}
+.more-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px!important}
+.more-grid .project-meta h3{font-size:20px}
+.more-grid .project-meta p{font-size:15px}
+/* phone mockups get a frame */
+.shot.screen img{border:1px solid rgba(0,0,0,.12);border-radius:22px;box-shadow:0 14px 34px -18px rgba(0,0,0,.35);background:#fff}
 
 /* footer */
 .footer{background:var(--ink);color:#fff;padding:clamp(56px,8vw,96px) 0 40px;margin-top:clamp(56px,8vw,96px)}
@@ -169,6 +176,7 @@ details[open] summary::after{transform:rotate(45deg)}
 /* responsive */
 @media (max-width:900px){
   .hero-inner,.about-hero .hero-inner,.case-hero-inner{grid-template-columns:1fr}
+  .more-grid{grid-template-columns:1fr 1fr!important}
   .about-hero .hero-photo{order:-1}
   .hero-photo img{max-width:320px}
   .multi,.split{grid-template-columns:1fr}
@@ -195,3 +203,4 @@ details[open] summary::after{transform:rotate(45deg)}
 .icons a:hover{transform:translateY(-3px);background:#000}
 .icons svg{width:22px;height:22px}
 .icons .be{font:700 17px/1 Inter,sans-serif;letter-spacing:-.02em}
+.video.portrait{aspect-ratio:222/426;width:min(340px,80%);margin-inline:auto;border-radius:28px}
