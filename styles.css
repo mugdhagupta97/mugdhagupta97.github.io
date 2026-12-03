@@ -37,11 +37,13 @@ li p{margin:0}
 .sec{padding:60px 0;position:relative}
 main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 .media img{width:100%}
+.col > .media + *,.col > .video + *{margin-top:28px}
+.col > * + .media{margin-top:28px}
 
 /* nav */
 .nav{position:absolute;top:0;left:0;right:0;z-index:30}
 .navbar{width:min(1308px,calc(100% - 2 * var(--side) + 48px));margin:24px auto 0;min-height:70px;padding:12px 24px;border-radius:999px;background:rgba(235,235,235,.8);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 24px}
-.logo{font:700 34px/1 'PT Serif',Georgia,serif;color:#3a3a3a;text-decoration:none;letter-spacing:-.04em;padding:4px 2px 8px}
+.logo{font:700 34px/1 'PT Serif',Georgia,serif;color:#3a3a3a;text-shadow:2px 2px 0 rgba(0,0,0,.2);text-decoration:none;letter-spacing:-.04em;padding:4px 2px 8px}
 .navbar nav{display:flex;gap:24px;align-items:center}
 .flip{position:relative;display:inline-block;overflow:hidden;font:400 16px/1.47 var(--ui);color:#787878;text-decoration:none;padding:8px 0}
 .flip span{display:block;transition:transform .3s cubic-bezier(.22,.61,.36,1)}
@@ -132,15 +134,18 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 /* galleries */
 .gal-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:48px;align-items:start}
 .gal-phones{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:43px;justify-items:center;align-items:start}
-/* iPhone mockup: thin bezel with a light edge stroke, side buttons, dynamic island inside the screen */
-.phone{position:relative;width:100%;max-width:300px;aspect-ratio:71.5/147;border-radius:16.5%/8%;background:#1b1b1d;
-  box-shadow:inset 0 0 0 1.5px #5a5a5e,inset 0 0 0 3px #2b2b2e,0 22px 40px -26px rgba(0,0,0,.55)}
-.phone-screen{position:absolute;inset:1.9% 4%;border-radius:12.5%/6%;overflow:hidden;background:#fff}
-.phone-screen img{width:100%;height:100%;object-fit:cover;object-position:top}
-.island{position:absolute;top:2%;left:50%;width:31%;height:3.6%;background:#000;border-radius:999px;transform:translateX(-50%)}
-.pbtn{position:absolute;left:-1.4%;top:15%;width:1.6%;height:25%;border-radius:3px 0 0 3px;
-  background:linear-gradient(#2b2b2e 0 14%,transparent 14% 30%,#2b2b2e 30% 62%,transparent 62% 70%,#2b2b2e 70%)}
-.phone::after{content:"";position:absolute;right:-1.4%;top:25%;width:1.6%;height:13%;border-radius:0 3px 3px 0;background:#2b2b2e}
+/* iPhone mockup (matches UXfolio's device frame): graphite rim with a light edge, black bezel,
+   side buttons, dynamic island inside the screen; the screen scrolls like the real app */
+.phone{position:relative;width:100%;max-width:300px;aspect-ratio:71.5/147;border-radius:16%/7.8%;background:#050505;
+  box-shadow:0 0 0 2px #2d2d31,0 0 0 3.5px #6b6b70,0 0 0 4.5px #1d1d20,0 26px 44px -24px rgba(0,0,0,.5)}
+.phone-screen{position:absolute;inset:2.1% 4.4%;border-radius:12.6%/6.1%;overflow-x:hidden;overflow-y:auto;background:#fff;
+  scrollbar-width:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.phone-screen::-webkit-scrollbar{display:none}
+.phone-screen img{width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top}
+.island{position:absolute;top:3.4%;left:50%;width:28%;height:3.5%;background:#000;border-radius:999px;transform:translateX(-50%);z-index:2;pointer-events:none}
+.pbtn{position:absolute;left:calc(-1.6% - 4px);top:15%;width:2%;height:25%;border-radius:3px 0 0 3px;
+  background:linear-gradient(#3a3a3e 0 13%,transparent 13% 30%,#3a3a3e 30% 60%,transparent 60% 70%,#3a3a3e 70%)}
+.phone::after{content:"";position:absolute;right:calc(-1.6% - 4px);top:25%;width:2%;height:14%;border-radius:0 3px 3px 0;background:#3a3a3e}
 .gal-phones .phone{max-width:300px}
 
 [data-slider]{position:relative}
