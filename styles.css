@@ -137,15 +137,15 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 /* iPhone mockup (matches UXfolio's device frame): graphite rim with a light edge, black bezel,
    side buttons, dynamic island inside the screen; the screen scrolls like the real app */
 .phone{position:relative;width:100%;max-width:300px;aspect-ratio:71.5/147;border-radius:16%/7.8%;background:#050505;
-  box-shadow:0 0 0 2px #2d2d31,0 0 0 3.5px #6b6b70,0 0 0 4.5px #1d1d20,0 26px 44px -24px rgba(0,0,0,.5)}
-.phone-screen{position:absolute;inset:2.1% 4.4%;border-radius:12.6%/6.1%;overflow-x:hidden;overflow-y:auto;background:#fff;
+  box-shadow:0 0 0 1px #2d2d31,0 0 0 2px #8a8a90,0 0 0 2.5px #2a2a2d,0 22px 40px -24px rgba(0,0,0,.45)}
+.phone-screen{position:absolute;inset:1.3% 2.9%;border-radius:13.6%/6.6%;overflow-x:hidden;overflow-y:auto;background:#fff;
   scrollbar-width:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .phone-screen::-webkit-scrollbar{display:none}
 .phone-screen img{width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top}
-.island{position:absolute;top:3.4%;left:50%;width:28%;height:3.5%;background:#000;border-radius:999px;transform:translateX(-50%);z-index:2;pointer-events:none}
-.pbtn{position:absolute;left:calc(-1.6% - 4px);top:15%;width:2%;height:25%;border-radius:3px 0 0 3px;
+.island{position:absolute;top:2.6%;left:50%;width:28%;height:3.5%;background:#000;border-radius:999px;transform:translateX(-50%);z-index:2;pointer-events:none}
+.pbtn{position:absolute;left:calc(-1% - 2px);top:15%;width:1.2%;height:25%;border-radius:3px 0 0 3px;
   background:linear-gradient(#3a3a3e 0 13%,transparent 13% 30%,#3a3a3e 30% 60%,transparent 60% 70%,#3a3a3e 70%)}
-.phone::after{content:"";position:absolute;right:calc(-1.6% - 4px);top:25%;width:2%;height:14%;border-radius:0 3px 3px 0;background:#3a3a3e}
+.phone::after{content:"";position:absolute;right:calc(-1% - 2px);top:25%;width:1.2%;height:14%;border-radius:0 3px 3px 0;background:#3a3a3e}
 .gal-phones .phone{max-width:300px}
 
 [data-slider]{position:relative}
@@ -264,3 +264,10 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .rv{opacity:1;transform:none}
 }
+
+/* Sprout branding row: equal image boxes so headings line up */
+#s-8008d8 .col{align-self:start}
+#s-8008d8 .media{aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+#s-8008d8 .media img{width:100%;height:100%;object-fit:contain}
+/* headings that were bolded inside the editor shouldn't go heavier than the theme weight */
+.page-favio :is(h1,h2,h3,h4,h5) :is(strong,b){font-weight:inherit}
