@@ -10,41 +10,40 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Inter:wght@400;500;600&family=Source+Sans+3:wght@400;600&family=PT+Serif:wght@700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<style>:root{--accent:#FFB224}</style>
-
+<style>:root{--hf:Lexend,Lexend,system-ui,sans-serif;--bf:Roboto,system-ui,sans-serif}</style>
 </head>
-<body class="">
+<body class="page-default">
 <a class="skip" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"><span></span></div>
 <header class="nav">
-  <div class="nav-inner">
-    <a class="logo" href="/index.html" aria-label="Mugdha Gupta, home">Mugdha Gupta<span class="dot">.</span></a>
+  <div class="navbar">
+    <a class="logo" href="/index.html" aria-label="Mugdha Gupta, home">mg</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     <nav aria-label="Main">
-      <a href="/index.html#work" data-nav="work">Work</a>
-      <a href="/about.html" data-nav="about">About</a>
-      <a href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener">Other work</a>
-      <a class="nav-cta" href="/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="flip" href="/index.html" data-text="Home"><span>Home</span></a>
+      <a class="flip" href="/about.html" data-text="About"><span>About</span></a>
+      <a class="flip" href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener" data-text="Other Works"><span>Other Works</span></a>
+      <a class="flip" href="/resume.pdf" target="_blank" rel="noopener" data-text="Resume"><span>Resume</span></a>
     </nav>
   </div>
 </header>
 <main id="main">
-<section class="wrap prose" style="padding:120px 0"><h1>Page not found</h1><p><a class="btn" href="/">Back to home</a></p></section></main>
-<footer class="footer reveal" id="contact">
+<section class="sec"><div class="wrap" style="text-align:center;padding:160px 0 40px"><h1>Page not found</h1><p><a class="ubtn" href="/">Back to home</a></p></div></section><footer class="sec footer">
   <div class="wrap">
-    <p class="eyebrow">Let’s connect</p>
-    <h2 class="foot-title">Have a project or a role in mind?</h2>
-    <a class="mail" href="mailto:mugdhagupta97@gmail.com">mugdhagupta97@gmail.com</a>
-    <div class="social">
-      <a href="https://www.linkedin.com/in/mugdhagupta7/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener">Behance</a>
-      <a href="https://www.instagram.com/the_wild.flower/" target="_blank" rel="noopener">Instagram</a>
-    </div>
-    <p class="small">© 2026 Mugdha Gupta · Vancouver, BC</p>
+    <p class="f-kicker"><strong>Let's Connect</strong></p>
+    <h2 class="f-mail"><a href="mailto:mugdhagupta97@gmail.com">mugdhagupta97@gmail.com</a></h2>
+    <div class="socials"><a href="https://www.linkedin.com/in/mugdhagupta7/" target="_blank" rel="noopener" aria-label="Linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.6-1.8 3.9 0 4.5 2.4 4.5 5.6v5.7h-4v-5c0-1.2 0-2.8-1.7-2.8s-2.3 1.3-2.3 2.7v5.1h-4v-11z"/></svg></a><a href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener" aria-label="Behance"><span class="be">Bē</span></a><a href="https://www.instagram.com/the_wild.flower/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a></div>
+    <div class="f-line"></div>
+    <nav class="f-links" aria-label="Footer">
+      <a class="flip" href="/index.html" data-text="Home"><span>Home</span></a>
+      <a class="flip" href="/about.html" data-text="About"><span>About</span></a>
+      <a class="flip" href="https://www.behance.net/mugdhagupta7" target="_blank" rel="noopener" data-text="Other Works"><span>Other Works</span></a>
+      <a class="flip" href="/resume.pdf" target="_blank" rel="noopener" data-text="Resume"><span>Resume</span></a>
+    </nav>
   </div>
 </footer>
-<div class="lightbox" hidden><button type="button" class="lb-close" aria-label="Close image">×</button><img alt=""></div>
+</main>
 <script src="/site.js" defer></script>
 </body>
 </html>
