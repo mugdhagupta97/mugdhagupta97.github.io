@@ -336,3 +336,11 @@ h1,h2,h3,h4,h5,h6{color:#000}
   .meta-cards h4,.meta-cards h2{font-size:10.5px}
   .meta-cards{column-gap:10px}
 }
+
+/* space between a picture and the text under it */
+.sec .col > .media + *,.sec .col > .video + *,.sec .col > .media.framed + *{margin-top:32px}
+.sec .col > * + .media{margin-top:32px}
+.sec .col > .media + :is(h2,h3,h4,h5){margin-bottom:12px}
+#s-dc6851 .col{align-self:start}
+#s-dc6851 .media{aspect-ratio:5/8.6;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#s-dc6851 .media img{height:auto}
