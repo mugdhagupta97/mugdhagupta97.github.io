@@ -296,12 +296,6 @@ h1,h2,h3,h4,h5,h6{color:#000}
 .col > p[style*="center"],.col > h2[style*="center"],.col > h3[style*="center"],.col > h4[style*="center"]{margin-inline:auto}
 .col > p[style*="center"]{max-width:68ch}
 .sec-general .col > h3,.sec-columns .col > h3,.sec-general .col > h4,.sec-columns .col > h4{margin-top:0}
-/* meta columns: Role / Output / Timeframe */
-.meta h2,.meta h3,.meta h4,.meta-cards h2,.meta-cards h3,.meta-cards h4{font:600 12.5px/1.4 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:#6e6e73;margin:0 0 6px}
-.meta p{font-size:17px;font-weight:500;color:#111;margin:0 0 22px}
-.meta-cards .card p{font-size:18px;font-weight:500;color:#111}
-.meta-cards .card{padding:26px 28px}
-.meta-cards .card strong{font-weight:inherit}
 /* case hero breathing room */
 .crumb{position:absolute;left:0;right:0;top:110px;z-index:5;font:500 14px/1 var(--ui)}
 .crumb a{color:#6e6e73;text-decoration:none}
@@ -331,12 +325,7 @@ h1,h2,h3,h4,h5,h6{color:#000}
 .mh-text .mh-p{line-height:1.55;max-width:46ch}
 #s-3f8003 .mh-p{font-weight:400}
 .page-favio .crumb a{color:#0b3d27}
-@media (max-width:900px){
-  .meta-cards .card{grid-column:span 4;padding:16px 12px}
-  .meta-cards .card p{font-size:14px}
-  .meta-cards h4,.meta-cards h2{font-size:10.5px}
-  .meta-cards{column-gap:10px}
-}
+
 
 /* space between a picture and the text under it */
 .sec .col > .media + *,.sec .col > .video + *,.sec .col > .media.framed + *{margin-top:32px}
