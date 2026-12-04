@@ -432,3 +432,7 @@ p,li{color:#000}
 .project:hover .p-img{box-shadow:0 28px 50px -30px rgba(0,0,0,.45)}
 .project:hover .p-img img{transform:scale(1.03)}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}.p-img{transform:none!important}}
+
+/* never let full-width carousels make the page scroll sideways */
+html,body{overflow-x:clip;max-width:100%}
+@supports not (overflow:clip){body{overflow-x:hidden}}
