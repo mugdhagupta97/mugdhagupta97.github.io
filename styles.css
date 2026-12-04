@@ -244,7 +244,7 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 .f-links .flip{color:#000}
 
 /* entrance (UXfolio fades blocks in) */
-.js .rv{opacity:0;transition:opacity .6s ease}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
 .js .rv.in{opacity:1;transform:none}
 
 /* responsive */
@@ -422,3 +422,17 @@ p,li{color:#000}
 /* logo: name wordmark */
 .logo{font:600 21px/1 Lexend,system-ui,sans-serif;color:#000;letter-spacing:-.01em;text-shadow:none;padding:6px 2px}
 @media (max-width:600px){.logo{font-size:19px}}
+
+/* ---- Framer-style touches (kept subtle) ---- */
+/* smooth cross-page fade where the browser supports it */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s;animation-timing-function:ease}
+/* project cards: gentle 3D tilt + soft shadow */
+.p-img{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.22,.61,.36,1),box-shadow .5s;will-change:transform}
+.project:hover .p-img{box-shadow:0 28px 50px -30px rgba(0,0,0,.45)}
+.project:hover .p-img img{transform:scale(1.03)}
+/* custom "View" cursor on project cards */
+.vcursor{position:fixed;left:0;top:0;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:#000;color:#fff;display:grid;place-items:center;font:600 14px/1 var(--ui);letter-spacing:.02em;pointer-events:none;z-index:50;transform:scale(0);transition:transform .25s cubic-bezier(.22,.61,.36,1);will-change:transform,left,top}
+.vcursor.on{transform:scale(1)}
+@media (hover:hover) and (pointer:fine){.pgrid .project,.rel{cursor:none}}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}.p-img{transform:none!important}.vcursor{display:none}}
