@@ -382,3 +382,4 @@ p,li{color:#000}
 .slide-ui{justify-content:center}
 .slide-ui .arrows{display:none}
 .dots button{cursor:pointer}
+.scroll-dots{display:flex;justify-content:center;margin-top:16px}

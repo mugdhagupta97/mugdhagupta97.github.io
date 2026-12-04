@@ -60,6 +60,34 @@
     go(0);
   });
 
+  /* phone rows that scroll sideways on small screens get a dot indicator underneath */
+  document.querySelectorAll('.gal-phones').forEach(row => {
+    const items = [...row.children];
+    const bar = document.createElement('div');
+    bar.className = 'scroll-dots';
+    const dots = document.createElement('div');
+    dots.className = 'dots';
+    bar.appendChild(dots);
+    row.after(bar);
+    items.forEach((it, k) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-label', 'Show screen ' + (k + 1));
+      b.addEventListener('click', () => row.scrollTo({ left: it.offsetLeft - (row.clientWidth - it.offsetWidth) / 2, behavior: 'smooth' }));
+      dots.appendChild(b);
+    });
+    const upd = () => {
+      const scrollable = row.scrollWidth > row.clientWidth + 4;
+      bar.style.display = scrollable ? '' : 'none';
+      if (!scrollable) return;
+      const mid = row.scrollLeft + row.clientWidth / 2;
+      let best = 0, bd = 1e9;
+      items.forEach((it, k) => { const d = Math.abs(it.offsetLeft + it.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = k; } });
+      [...dots.children].forEach((d, k) => d.classList.toggle('on', k === best));
+    };
+    row.addEventListener('scroll', upd, { passive: true });
+    addEventListener('resize', upd); addEventListener('load', upd); upd();
+  });
+
   /* Sprout process bar: tick steps off as you scroll through the section range */
   document.querySelectorAll('[data-process]').forEach(wrap => {
     const steps = [...wrap.querySelectorAll('.psteps li')];
