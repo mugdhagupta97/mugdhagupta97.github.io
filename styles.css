@@ -377,3 +377,8 @@ p,li{color:#000}
 .ui-center .arrows{display:none}
 @media (max-width:900px){.cap.cap-num{font-size:22px;margin-top:28px}}
 @media (max-width:900px){.home-hero{display:block;padding-top:132px;min-height:0}}
+
+/* UXfolio slider controls everywhere: centred dot pill, no arrow buttons */
+.slide-ui{justify-content:center}
+.slide-ui .arrows{display:none}
+.dots button{cursor:pointer}
