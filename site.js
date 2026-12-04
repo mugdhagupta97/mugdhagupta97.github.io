@@ -114,7 +114,7 @@
   const cv = document.querySelector('.dotgrid');
   if (cv) {
     const ctx = cv.getContext('2d');
-    const GAP = 20, R = 1, PROX = 150, SPEED = 100, SHOCK = 250, SHOCK_K = 5, RET = 1500;
+    const GAP = 20, R = 1, PROX = 150, SPEED = 600, SHOCK = 250, SHOCK_K = 5, RET = 900;
     const base = [225, 225, 225], act = [9, 9, 9];
     let dots = [], W = 0, H = 0, running = false;
     const m = { x: -1e4, y: -1e4, lx: 0, ly: 0, lt: 0 };
@@ -137,7 +137,7 @@
       if (t < OUT) { const k = 1 - Math.pow(1 - t / OUT, 3); return [d.fx * k, d.fy * k]; }
       const p = (t - OUT) / RET;
       if (p >= 1) { d.t0 = -1; return [0, 0]; }
-      const k = 1 - elastic(p); return [d.fx * k, d.fy * k];
+      const k = Math.pow(1 - p, 3); return [d.fx * k, d.fy * k];   // smooth glide back, no wobble
     }
     function frame(now) {
       ctx.clearRect(0, 0, W, H);
@@ -165,7 +165,7 @@
         const dist = Math.hypot(d.x - x, d.y - y);
         if (dist < PROX && d.t0 < 0) {
           const k = Math.min(1, speed / 5000);
-          kick(d, (d.x - x) * 0.35 + vx * 0.005 * k * 10, (d.y - y) * 0.35 + vy * 0.005 * k * 10);
+          kick(d, (d.x - x) * 0.12 + vx * 0.006 * k, (d.y - y) * 0.12 + vy * 0.006 * k);
         }
       }
     }, { passive: true });
@@ -173,7 +173,7 @@
       const r = cv.getBoundingClientRect(), cx = e.clientX - r.left, cy = e.clientY - r.top;
       for (const d of dots) {
         const dist = Math.hypot(d.x - cx, d.y - cy);
-        if (dist < SHOCK) { const f = Math.max(0, 1 - dist / SHOCK); kick(d, (d.x - cx) * SHOCK_K * f * 0.2, (d.y - cy) * SHOCK_K * f * 0.2); }
+        if (dist < SHOCK) { const f = Math.max(0, 1 - dist / SHOCK); kick(d, (d.x - cx) * SHOCK_K * f * 0.06, (d.y - cy) * SHOCK_K * f * 0.06); }
       }
     });
     build();
