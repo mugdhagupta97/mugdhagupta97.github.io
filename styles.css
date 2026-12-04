@@ -408,3 +408,11 @@ p,li{color:#000}
 #s-2723ef .carousel .slide{flex-basis:min(980px,88vw)}
 #s-2723ef .carousel .slide img{width:100%;height:auto;max-height:520px;object-fit:contain}
 #s-2723ef .cap{margin-top:20px}
+
+/* calmer link hover: no flipping text, just a soft colour change */
+.flip::before{display:none}
+.flip span{transition:none!important;transform:none!important}
+.flip{transition:color .2s ease}
+.flip:hover{color:#000}
+.f-links .flip{color:#55575c}
+.f-links .flip:hover{color:#000}
