@@ -1,0 +1,5560 @@
+{
+ "guided-run": {
+  "url": "https://uxfol.io/preview/p/ae208820/93d3825c",
+  "title": "Guided Run Design",
+  "sections": [
+   {
+    "i": 0,
+    "id": "section-69bbf1ce7313a2fa007f3199",
+    "cls": "ufo-sec ufo-sec--navigation nav-overlay",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 118,
+    "blocks": []
+   },
+   {
+    "i": 1,
+    "id": "section-6b060d6c22b0d3a281a9462c",
+    "cls": "ufo-sec ufo-sec--mainheader ufo-sec--header-main",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 699,
+    "blocks": [
+     {
+      "t": "H1",
+      "html": "Guided Run Design",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "56px"
+     },
+     {
+      "t": "P",
+      "html": "A personal project: a smartwatch guided run that coaches you with a quick look or a buzz, shaped over three iterations with runners.",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/watchpng-90981e28-6793-4606-9037-eab33784006f.webp",
+      "alt": "",
+      "x": 950,
+      "w": 364,
+      "h": 386,
+      "nw": 776,
+      "nh": 776,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "id": "section-6b060d6a22b0d3a281a94512",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 442,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Why I started this project",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "I\u2019m a runner, and so are most of my friends. Guided runs on a watch often mean squinting at numbers or buzzing you don\u2019t understand.",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Iteration 1",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "It looked finished on my laptop, but on a moving wrist the alerts were too wordy, Pause sat under your thumb and heart rate was hidden.",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Role",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Product designer (solo)",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Project",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Personal project",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Platform",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Smartwatch and phone",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "id": "section-6b07d9c5f990febad4dde2f7",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 482,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/iteration-1-c74922da-4678-4762-9adf-6b04ecd1031e.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 362,
+      "nw": 2232,
+      "nh": 680,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "id": "section-6b060d6a22b0d3a281a94515",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 294,
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "What runners told me",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p>Too many numbers on one screen</p></li><li><p>Pause was easy to hit by accident</p></li><li><p>Heart rate was hidden</p></li><li><p>Labels were too small</p></li><li><p>Alerts had too much text</p></li>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "Iteration 2: what I changed",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p>Pace became the one big number</p></li><li><p>Controls moved one swipe away</p></li><li><p>Heart rate is back on the main screen</p></li><li><p>Bigger labels with their own colour</p></li><li><p>Each alert is a colour, a word and a buzz</p></li>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "id": "section-6b060d6a22b0d3a281a94519",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Talking to more runners",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "I checked the feedback against real runs at One Run Club in Vancouver and looked at how Apple Watch, Garmin, Runna and Nike coach runners.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "id": "section-6b0f6af10037a93b9ed68f68",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 633,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/personas-169-fa2acd0c-8b04-4a64-8b66-f874aaa62973.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 344,
+      "w": 752,
+      "h": 423,
+      "nw": 2880,
+      "nh": 1620,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/competitors-169-ba89cf84-a55e-416a-8cca-60fa8f69185c.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 1520,
+      "w": 0,
+      "h": 0,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "id": "section-6b060d6b22b0d3a281a94522",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 690,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/guided-run-watch-3dc982b9-99ad-41d2-a411-769ad43ab225.webp",
+      "alt": "",
+      "x": 126,
+      "w": 570,
+      "h": 570,
+      "nw": 1440,
+      "nh": 1440,
+      "cls": "aspect-ratio-undefined"
+     },
+     {
+      "t": "H3",
+      "html": "Key takeaways",
+      "x": 847,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p>Fewer, clearer alerts</p></li><li><p>The time always visible</p></li><li><p>Heart rate at a glance</p></li><li><p>Runners set their own pace range</p></li><li><p>A way to stop coaching</p></li><li><p>Encouragement when you\u2019re on pace</p></li>",
+      "x": 847,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "id": "section-6b060d6b22b0d3a281a94547",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 209,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User flow and information architecture",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Setup and review live on the phone; the watch only shows what you need mid-run.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "id": "section-6b07dcd2f990febad4de7173",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 848,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/user-flow-7170ec7f-c5e6-49f6-b8bd-668405dee1ec.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 728,
+      "nw": 2480,
+      "nh": 1520,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 10,
+    "id": "section-6b07dcb1f990febad4de67e4",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 1732,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/information-architecture-9a373bc3-7e58-4bff-bd45-3bd6e8994f0b.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 1612,
+      "nw": 1120,
+      "nh": 1520,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 11,
+    "id": "section-6b07e70ff990febad4e03cc9",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Alert system",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Colour changes right away; a buzz only comes if you\u2019re still off pace after 20 seconds. Heart rate always comes first.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 12,
+    "id": "section-6b060d6b22b0d3a281a94549",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 296,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Long + short pulse",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Every kilometre, along with your km time on screen.",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Two taps",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "You\u2019ve been off your pace for 20 seconds.",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Heartbeat",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Your heart rate went over your limit.",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 13,
+    "id": "section-6b07dc90f990febad4de6651",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 596,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/alert-system-67abf8a5-28c3-4fdc-9bd4-886f81241849.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 476,
+      "nw": 1920,
+      "nh": 769,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 14,
+    "id": "section-6b07e8bff990febad4e08ed5",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 1171,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/haptics-b7658518-46d8-44f4-8151-06e68bff718d.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 1051,
+      "nw": 1920,
+      "nh": 1698,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 15,
+    "id": "section-6b07dc54f990febad4de61ca",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 630,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/wireframes-a2cb2e2e-03a6-4dfb-af4b-36fa4b235f31.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 510,
+      "nw": 1920,
+      "nh": 825,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 16,
+    "id": "section-6b060d6b22b0d3a281a9454c",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Design system",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Bright status colours that stay readable in sunlight, and Barlow Condensed so big numbers fit a small screen.",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Components and hierarchy",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Pace is the hero number, with time above and heart rate below. The ring shows progress to 5K.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 17,
+    "id": "section-6b07dc31f990febad4de4251",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 2666,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/design-system-4e30ab43-2dd7-4657-b6d7-b3dcee609b10.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 2546,
+      "nw": 1344,
+      "nh": 2880,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 18,
+    "id": "section-6b07e740f990febad4e0478e",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 297,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Iteration 3: testing and trade-offs",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "A blur test confirmed pace reads first. Usability testing led to black text on amber, a smaller zone bar beside heart rate and controls on their own screen.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "<strong>Trade-offs:</strong> pace got slightly smaller to fit the time, and the 20-second delay means a short hill won\u2019t trigger a nudge.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 19,
+    "id": "section-6b07dc10f990febad4de3871",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 632,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/glance-test-114ee8e6-8353-49f5-8a51-00b3adb0c6ad.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 512,
+      "nw": 1920,
+      "nh": 827,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 20,
+    "id": "section-6b07dbcdf990febad4de368b",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 1043,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/usability-test-1bfd125c-a871-44d2-b58d-a28703623b02.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 923,
+      "nw": 1920,
+      "nh": 1491,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 21,
+    "id": "section-6b07d89ef990febad4ddc3b5",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 280,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Final screens",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "The full run on the watch, with setup and summary on the phone.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "BTN",
+      "label": "Prototype",
+      "href": "https://www.figma.com/proto/xEYaxkAfGa6emSPfGu1TeE/Vitalist-redesign?node-id=89-4706&starting-point-node-id=89%3A4706&t=ZLFB2odaJaiXwpkw-1"
+     }
+    ]
+   },
+   {
+    "i": 22,
+    "id": "section-6b07db57f990febad4de2447",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 577,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/final-screens-03f0efe2-98db-4408-9f51-2c7c8fc36c8a.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 457,
+      "nw": 2340,
+      "nh": 900,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   },
+   {
+    "i": 23,
+    "id": "section-6b060d6b22b0d3a281a94543",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 708,
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/setup-screen-ef9041d7-e680-4b0c-a5a4-07a6e35e835d.webp",
+      "alt": "Image gallery item",
+      "x": 616,
+      "w": 208,
+      "h": 571,
+      "nw": 764,
+      "nh": 2095,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/section-media/summary-screen-97bc63a2-a399-4880-b9d9-2bc0c80d8768.webp",
+      "alt": "Image gallery item",
+      "x": 1234,
+      "w": 208,
+      "h": 913,
+      "nw": 583,
+      "nh": 2555,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 24,
+    "id": "section-6b07d8bcf990febad4ddc40b",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 396,
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Reflection",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Every iteration changed after someone new tried it. A runner said the heartbeat icon looked like six nudges, so I redrew it like a real heartbeat. The haptics took the most work: each vibration had to earn its place.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H3",
+      "html": "Next steps",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Test on a real watch during a real run. Thank you to my runner friends who tested every iteration with me.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   }
+  ]
+ },
+ "graffix": {
+  "url": "https://uxfol.io/preview/p/ae208820/e954ac18",
+  "title": "Graffix \u2013 Discover Local Artists",
+  "sections": [
+   {
+    "i": 0,
+    "id": "section-69bbf1ce7313a2fa007f3199",
+    "cls": "ufo-sec ufo-sec--navigation nav-overlay",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 118,
+    "text": "Home\nAbout\nOther Works",
+    "blocks": []
+   },
+   {
+    "i": 1,
+    "id": "section-6a1d2b7328aed915b9ab2032",
+    "cls": "ufo-sec ufo-sec--mainheader ufo-sec--header-main",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 914,
+    "text": "Graffix\nLet's Explore Local Creativity",
+    "blocks": [
+     {
+      "t": "H1",
+      "html": "<span style=\"color: rgb(228, 61, 55);\">Graffix</span>",
+      "x": 332,
+      "w": 776,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "56px"
+     },
+     {
+      "t": "H2",
+      "html": "Let's Explore Local Creativity",
+      "x": 332,
+      "w": 776,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "30px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Connected_Character_App_Showcase-fd1037b2-4d01-4c88-b03d-0f146d5d9596.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 510,
+      "nw": 1671,
+      "nh": 941,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "id": "section-6a1d2bd228aed915b9ab3f18",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 429,
+    "text": "Overview\n\nIn the age of AI-generated art, the value of original human-created artwork is diminishing. Local artists often struggle to gain visibility and recognition for their work, as there are limited platforms to showcase and discover curated pieces from these talented individuals. Additionally, art enthusiasts interested in original artworks find it challenging to discover and connect with local artists.\n\nGraffix is a mobile app designed to bridge the gap between local artists and art lovers. Art lovers can filter and search for local artists within their city and discover hidden gems through an interactive treasure hunt experience in the app. This gamified feature helps create engagement within the community, promotes artists and their work, and helps to enrich the creative influence in our city.\n\nRole\n\nLead UX designer\n\nOutput\n\nMobile App\n\nTimeframe\n\n12 Weeks",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<span style=\"color: rgb(228, 61, 55);\">Overview</span>",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "In the age of AI-generated art, the value of original human-created artwork is diminishing. Local artists often struggle to gain visibility and recognition for their work, as there are limited platforms to showcase and discover curated pieces from these talented individuals. Additionally, art enthusiasts interested in original artworks find it challenging to discover and connect with local artists.",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "Graffix is a mobile app designed to bridge the gap between local artists and art lovers. Art lovers can filter and search for local artists within their city and discover hidden gems through an interactive treasure hunt experience in the app. This gamified feature helps create engagement within the community, promotes artists and their work, and helps to enrich the creative influence in our city.",
+      "x": 126,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "Role",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Lead UX designer",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "Output",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Mobile App",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "Timeframe",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "12 Weeks",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "id": "section-6a1d3fe03fcbed32d4300d55",
+    "cls": "ufo-sec ufo-sec--animatedtext",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 116,
+    "text": "Process\nIdeation\nMarket Research\nCompetitive Analysis\nUserflow\nWireframes\nMockups\nProcess\nIdeation\nMarket Research\nCompetitive Analysis\nUserflow\nWireframes\nMockups\nProcess\nIdeation\nMarket Research\nCompetitive Analysis\nUserflow\nWireframes\nMockups\nProcess\nIdeation\nMarket Research\nCompetitive Analysis\nUserflow\nWireframes\nMockups",
+    "blocks": []
+   },
+   {
+    "i": 4,
+    "id": "section-6ae50d6f9fcae753a1c1bb80",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 214,
+    "text": "User Research\n\nWe focused on understanding both sides of the local art community: artists trying to get their work noticed and people looking for art they connect with. Our goal was to understand what makes it difficult for artists to reach an audience and for art lovers to discover talent in their own city.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<span style=\"color: rgb(228, 61, 55);\">User Research</span>",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "We focused on understanding both sides of the local art community: artists trying to get their work noticed and people looking for art they connect with. Our goal was to understand <strong>what makes it difficult for artists to reach an audience and for art lovers to discover talent in their own city.</strong>",
+      "x": 641,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "id": "section-6aec0a0892df81163e423683",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 208,
+    "text": "Our research pointed to three opportunities. Artists needed more accessible ways to reach people, art lovers needed a better way to find local talent, and both groups could benefit from an experience that encouraged discovery beyond a traditional gallery feed.\n\nThese findings helped us shape Graffix around artist profiles, location-based discovery, and ArtVenture.",
+    "blocks": [
+     {
+      "t": "P",
+      "html": "Our research pointed to three opportunities. Artists needed more accessible ways to reach people, art lovers needed a better way to find local talent, and both groups could benefit from an experience that encouraged discovery beyond a traditional gallery feed.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "These findings helped us shape Graffix around artist profiles, location-based discovery, and ArtVenture.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "id": "section-6ae50da59fcae753a1c1cbc1",
+    "cls": "ufo-sec ufo-sec--accordion",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 463,
+    "text": "Key Insights\nArtists need ways to showcase their work without renting a gallery.\n\nRenting a physical space can be expensive, especially for emerging artists. This highlighted an opportunity for a digital gallery where artists could share their work and reach more people.\n\nFinding local artists should be easier.\n\nArt lovers want to discover artists and artwork that match their interests, but they don\u2019t always know where to look. This helped shape Graffix\u2019s local discovery features and artist profiles, bringing artwork and artist information into one place.\n\nExploring art can be more than scrolling through images.\n\nWe identified an opportunity to make discovery more engaging. This inspired ArtVenture, a treasure hunt that encourages people to explore their city, find artwork, and learn about the artists behind it.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<span style=\"color: rgb(228, 61, 55);\">Key Insights</span>",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "28px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Artists need ways to showcase their work without renting a gallery.</strong>",
+      "x": 641,
+      "w": 637,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Renting a physical space can be expensive, especially for emerging artists. This highlighted an opportunity for a digital gallery where artists could share their work and reach more people.",
+      "x": 641,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Finding local artists should be easier.</strong>",
+      "x": 641,
+      "w": 637,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Art lovers want to discover artists and artwork that match their interests, but they don\u2019t always know where to look. This helped shape Graffix\u2019s local discovery features and artist profiles, bringing artwork and artist information into one place.",
+      "x": 641,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Exploring art can be more than scrolling through images.</strong>",
+      "x": 641,
+      "w": 637,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "We identified an opportunity to make discovery more engaging. This inspired ArtVenture, a treasure hunt that encourages people to explore their city, find artwork, and learn about the artists behind it.",
+      "x": 641,
+      "w": 673,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "id": "section-6aebb89b92df81163e2cad94",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 850,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Frame_1597880478-0874b916-a5d5-4833-9938-7f5c580afa0e.webp",
+      "alt": "",
+      "x": 126,
+      "w": 570,
+      "h": 730,
+      "nw": 2249,
+      "nh": 2880,
+      "cls": "aspect-ratio-undefined"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Frame_1597880477-7d49f036-4a8e-47a5-af6e-e2b7aa33213b.webp",
+      "alt": "",
+      "x": 744,
+      "w": 570,
+      "h": 658,
+      "nw": 2494,
+      "nh": 2880,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "id": "section-6ae50f0e9fcae753a1c265af",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "Core features based on key insights",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Core features based on key insights",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "id": "section-6aeb733592df81163e147cc1",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Discover Artwork\n\nFind local artists on the map and explore their artwork. Save pieces you love to your profile so you can easily find them again, or browse the community\u2019s most-liked artwork to discover something new.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Discover Artwork",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Find local artists on the map and explore their artwork. Save pieces you love to your profile so you can easily find them again, or browse the community\u2019s most-liked artwork to discover something new.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 10,
+    "id": "section-6aeb70f092df81163e13d3d5",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1243383201?autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 11,
+    "id": "section-6aeb75df92df81163e1584a6",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Connect with Artists\n\nGet to know the people behind the artwork. Visit artist profiles to learn about them and their work, then use their contact details to get in touch and support their creative journey.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Connect with Artists",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Get to know the people behind the artwork. Visit artist profiles to learn about them and their work, then use their contact details to get in touch and support their creative journey.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 12,
+    "id": "section-6aeb75ea92df81163e1586a6",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1243384874?autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 13,
+    "id": "section-6aeb766f92df81163e15917f",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Explore with ArtVenture\n\nTurn discovering art into a treasure hunt. Find QR codes placed by artists, scan them, and unlock exclusive content as you explore the local art scene.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Explore with ArtVenture",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Turn discovering art into a treasure hunt. Find QR codes placed by artists, scan them, and unlock exclusive content as you explore the local art scene.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 14,
+    "id": "section-6aeb75fa92df81163e15881d",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1243390651?autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 15,
+    "id": "section-6aeb7f5192df81163e18c908",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 548,
+    "text": "Competitors\n\nUnlike our competitors, Graffix prioritizes local artists, helping them gain visibility through a map feature that makes it easy for users to discover and connect with nearby artists. Additionally, Graffix offers a gamified discovery hunt, allowing art enthusiasts to collect unique artworks and engage more deeply with the local art scene.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "Competitors",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Unlike our competitors, Graffix prioritizes local artists, helping them gain visibility through a map feature that makes it easy for users to discover and connect with nearby artists. Additionally, Graffix offers a gamified discovery hunt, allowing art enthusiasts to collect unique artworks and engage more deeply with the local art scene.",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Graffix_art_platform_comparison_chart-86b18c73-045a-44db-990a-49c8d353a438.webp",
+      "alt": "",
+      "x": 744,
+      "w": 570,
+      "h": 428,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 16,
+    "id": "section-6aeb8c1692df81163e1d7fd8",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "From ideas to screens in six weeks",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "From ideas to screens in six weeks",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 17,
+    "id": "section-6aeb816f92df81163e194fc5",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 167,
+    "text": "We had six weeks to prepare Graffix\u2019s designs for developer handoff within a 12-week project. Once we defined the main features, we mapped out how artists and art lovers would move through the app, working with developers to keep our ideas achievable.",
+    "blocks": [
+     {
+      "t": "P",
+      "html": "We had six weeks to prepare Graffix\u2019s designs for developer handoff within a 12-week project. Once we defined the main features, we mapped out how artists and art lovers would move through the app, working with developers to keep our ideas achievable.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 18,
+    "id": "section-6aeb8b1a92df81163e1d45d8",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Choosing what mattered for the MVP\n\nDesigning for two user groups meant balancing different needs. Artists needed a way to showcase their work, while art lovers needed an easy way to discover it. For the first version, we focused on artist profiles, artwork discovery, and ArtVenture, the interactive art hunt that brought the two groups together.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "<strong>Choosing what mattered for the MVP</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Designing for two user groups meant balancing different needs. Artists needed a way to showcase their work, while art lovers needed an easy way to discover it. For the first version, we focused on artist profiles, artwork discovery, and ArtVenture, the interactive art hunt that brought the two groups together.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 19,
+    "id": "section-6aeb8c5692df81163e1d9b2d",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Building the first wireframes\n\nWith the user flows in place, we divided the features across the design team. I created the onboarding, homepage, map discovery, and search wireframes in Figma, focusing on helping users get started and find local art. These early screens helped us refine the layouts and navigation before moving into high-fidelity designs.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Building the first wireframes",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "With the user flows in place, we divided the features across the design team. I created the onboarding, homepage, map discovery, and search wireframes in Figma, focusing on helping users get started and find local art. These early screens helped us refine the layouts and navigation before moving into high-fidelity designs.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 20,
+    "id": "section-6aeb97e192df81163e21ac82",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 555,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aa9ed69613a2f26e954ac18/duzOhXvxObtWoqRK.webp",
+      "alt": "Image gallery item",
+      "x": 147,
+      "w": 179,
+      "h": 387,
+      "nw": 360,
+      "nh": 780,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Screenshot_2026-11-04_at_1.48.20_PM-bc5d7488-3cd8-412e-8085-a0016292460a.webp",
+      "alt": "Image gallery item",
+      "x": 389,
+      "w": 179,
+      "h": 771,
+      "nw": 328,
+      "nh": 1414,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Screenshot_2026-11-04_at_1.49.48_PM-303e1b1d-26bb-4dcb-8ef8-606334faf8e0.webp",
+      "alt": "Image gallery item",
+      "x": 631,
+      "w": 179,
+      "h": 551,
+      "nw": 314,
+      "nh": 968,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Screenshot_2026-11-04_at_1.51.10_PM-e37d1fb5-f5b5-476a-8f7a-b3ecf0b17170.webp",
+      "alt": "Image gallery item",
+      "x": 872,
+      "w": 179,
+      "h": 440,
+      "nw": 406,
+      "nh": 998,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Screenshot_2026-11-04_at_1.53.40_PM-443fe8ba-11f1-4532-8114-d8c386e86722.webp",
+      "alt": "Image gallery item",
+      "x": 1114,
+      "w": 179,
+      "h": 752,
+      "nw": 244,
+      "nh": 1026,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 21,
+    "id": "section-6aeb9dc392df81163e245bed",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 604,
+    "text": "Usability Test\nWhat went well\n\nAccording to our testing, users generally found our app very intuitive and easy to use. Of all our users, only one encountered an issue while accomplishing all of the given task. Users appreciated the simple and easy UI as all the task given were completed with as few clicks as possible. Users appreciated all of the features and expressed how much efficacy the app will have in the art community.\n\nSUS Score Calculation\n\nTo evaluate the usability of the Graffix app, a System Usability Scale (SUS) questionnaire was administered to a sample of users.\n\nAverage SUS Score: 86.67\n\nGraffix received an average System Usability Scale (SUS) score of 86.67 out of 100 across three participants.\n\nThis was an encouraging result for our prototype, although the small sample meant we couldn't draw broad conclusions about usability.\n\nThe testing also helped us identify areas where the navigation and interactions could be clearer, which we used to refine our final mockups.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Usability Test",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>What went well</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "According to our testing, users generally found our app very intuitive and easy to use. Of all our users, only one encountered an issue while accomplishing all of the given task. Users appreciated the simple and easy UI as all the task given were completed with as few clicks as possible. Users appreciated all of the features and expressed how much efficacy the app will have in the art community.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "SUS Score Calculation",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "To evaluate the usability of the Graffix app, a System Usability Scale (SUS) questionnaire was administered to a sample of users.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "Average SUS Score: 86.67",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Graffix received an average System Usability Scale (SUS) score of 86.67 out of 100 across three participants.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "This was an encouraging result for our prototype, although the small sample meant we couldn't draw broad conclusions about usability.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "The testing also helped us identify areas where the navigation and interactions could be clearer, which we used to refine our final mockups.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 22,
+    "id": "section-6aeb9ceb92df81163e23d998",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 516,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Graffix_SUS_Table-ff5af1eb-bdae-4d0a-ade5-500a8eba7117.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 396,
+      "nw": 2400,
+      "nh": 800,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 23,
+    "id": "section-6aebacc092df81163e28fa48",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 209,
+    "text": "Final Mockups\n\nWe used the usability testing results to refine our final mockups, addressing the issues users encountered and making the app easier to navigate.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Final Mockups",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We used the usability testing results to refine our final mockups, addressing the issues users encountered and making the app easier to navigate.",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 24,
+    "id": "section-6aeba7ea92df81163e2723ef",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 660,
+    "text": "01. Onboarding Screens",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Onboarding_16x9-75ded404-7a94-4b7c-8bca-cf5460deda36.webp",
+      "alt": "onboarding",
+      "x": 308,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Home_Discovery_16x9-60b78e51-8d1c-4cf8-951b-6a448b2a62d5.webp",
+      "alt": "homepage",
+      "x": 1204,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/ArtVenture_01_16x9-70b59a0f-58dd-4ad4-9685-c7b9db580800.webp",
+      "alt": "Artventure 1",
+      "x": 2100,
+      "w": 824,
+      "h": 464,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/ArtVenture_02_16x9-3f9574aa-16d7-4dff-979d-0713f2c217ab.webp",
+      "alt": "Artventure2",
+      "x": 2996,
+      "w": 824,
+      "h": 464,
+      "nw": 1328,
+      "nh": 747,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Profile_16x9-a0619079-effc-4ef5-9df8-50ef28114da2.webp",
+      "alt": "profile",
+      "x": 3892,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Onboarding_16x9-75ded404-7a94-4b7c-8bca-cf5460deda36.webp",
+      "alt": "onboarding",
+      "x": 4788,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Home_Discovery_16x9-60b78e51-8d1c-4cf8-951b-6a448b2a62d5.webp",
+      "alt": "homepage",
+      "x": 5684,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/ArtVenture_01_16x9-70b59a0f-58dd-4ad4-9685-c7b9db580800.webp",
+      "alt": "Artventure 1",
+      "x": 6580,
+      "w": 824,
+      "h": 464,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/ArtVenture_02_16x9-3f9574aa-16d7-4dff-979d-0713f2c217ab.webp",
+      "alt": "Artventure2",
+      "x": 7476,
+      "w": 824,
+      "h": 464,
+      "nw": 1328,
+      "nh": 747,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Profile_16x9-a0619079-effc-4ef5-9df8-50ef28114da2.webp",
+      "alt": "profile",
+      "x": -588,
+      "w": 824,
+      "h": 464,
+      "nw": 2304,
+      "nh": 1296,
+      "cls": ""
+     },
+     {
+      "t": "P",
+      "html": "01. Onboarding Screens",
+      "x": 126,
+      "w": 181,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "14px"
+     }
+    ]
+   },
+   {
+    "i": 25,
+    "id": "section-6aebaef192df81163e29ea84",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "Visual Design",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Visual Design",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 26,
+    "id": "section-6aebb59892df81163e2be977",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 447,
+    "text": "Logo\n\nGraffix\u2019s logo combines the letter \u201cG\u201d with a magnifying glass to represent discovering local art. Its rounded shape reflects creativity and connection, bringing artists and art lovers together.\n\nColor Selection\n\nI chose red to give Graffix a bold, creative feel and draw attention to key actions. Black and white keeps the interface simple, allowing the colorful artwork to stand out.\n\nTypography Selection\n\nI paired Lexend headings with Helvetica Neue body text. Lexend adds a friendly, distinctive touch, while Helvetica Neue keeps descriptions easy to read. Together, they create a clear hierarchy that helps users scan and explore.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "<strong>Logo</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Graffix\u2019s logo combines the letter \u201cG\u201d with a magnifying glass to represent discovering local art. Its rounded shape reflects creativity and connection, bringing artists and art lovers together.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Color Selection</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "I chose red to give Graffix a bold, creative feel and draw attention to key actions. Black and white keeps the interface simple, allowing the colorful artwork to stand out.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Typography Selection</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "I paired Lexend headings with Helvetica Neue body text. Lexend adds a friendly, distinctive touch, while Helvetica Neue keeps descriptions easy to read. Together, they create a clear hierarchy that helps users scan and explore.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 27,
+    "id": "section-6aebb37992df81163e2b4dfd",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 809,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Clean_design_system_component_board-6-7dfd8406-b7fe-402f-af81-8e809d89ba68.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Minimal_design_system_component_board-5-d8dfec02-21e9-42c4-add6-cc45e44f5bea.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 744,
+      "w": 570,
+      "h": 321,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Minimal_design_system_component_board-7-0c3768d0-d499-4743-98f7-edb741713ff2.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/gallery/Minimal_design_system_component_board-8-049fdb50-1548-409f-814d-dbc4090519b9.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 744,
+      "w": 570,
+      "h": 321,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 28,
+    "id": "section-6aeb8d6792df81163e1e0e25",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "Custom Illustrations\n\nI created custom illustrations for Graffix\u2019s onboarding to give users a friendly welcome and bring the app\u2019s creative personality to life from the first screen.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Custom Illustrations",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "I created custom illustrations for Graffix\u2019s onboarding to give users a friendly welcome and bring the app\u2019s creative personality to life from the first screen.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 29,
+    "id": "section-6aeb8fe692df81163e1ef377",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 605,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Artboard_1-d8e52aec-dd12-4bcd-9fd8-1295c8f55236.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 364,
+      "h": 485,
+      "nw": 1000,
+      "nh": 1000,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Artboard_2-03d7104a-8154-4969-bc70-cae4bbf2d78f.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 538,
+      "w": 364,
+      "h": 485,
+      "nw": 1000,
+      "nh": 1000,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954ac18/section-media/Artboard_3-4103eeac-1993-4214-af7b-fab130b64cb3.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 950,
+      "w": 364,
+      "h": 485,
+      "nw": 1000,
+      "nh": 1000,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 30,
+    "id": "section-6aebb68f92df81163e2c1541",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "Business Model",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Business Model",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 31,
+    "id": "section-6aeb850792df81163e1acfd5",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 544,
+    "text": "\ud83d\udcb3 Subscription Model\n\nArtists can pay to create unlimited art hunts, get their work featured, and see how people engage with their hunts. Extra perks could include early access to new features and hunt scheduling.\n\n\ud83c\udd93 Freemium Model\n\nUsers can join community art hunts and browse basic artist profiles for free, with limits on some features and the number of hunts they can join.\n\n\ud83e\udd1d Partnerships\n\nLocal businesses can sponsor art hunts and offer rewards or discounts. This helps them reach potential customers while generating revenue for Graffix.\n\n\ud83d\udecd\ufe0f In-App Purchases\n\nUsers can buy optional avatars and hunt themes to make their Graffix experience feel more personal.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "\ud83d\udcb3 <strong>Subscription Model</strong>",
+      "x": 159,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Artists can pay to create unlimited art hunts, get their work featured, and see how people engage with their hunts. Extra perks could include early access to new features and hunt scheduling.",
+      "x": 159,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "\ud83c\udd93 Freemium Model",
+      "x": 777,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Users can join community art hunts and browse basic artist profiles for free, with limits on some features and the number of hunts they can join.",
+      "x": 777,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "\ud83e\udd1d Partnerships",
+      "x": 159,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Local businesses can sponsor art hunts and offer rewards or discounts. This helps them reach potential customers while generating revenue for Graffix.",
+      "x": 159,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "\ud83d\udecd\ufe0f In-App Purchases",
+      "x": 777,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Users can buy optional avatars and hunt themes to make their Graffix experience feel more personal.",
+      "x": 777,
+      "w": 504,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 32,
+    "id": "section-6aebbee192df81163e2f22f0",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "Impact",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Impact",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(228, 61, 55)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 33,
+    "id": "section-6a1d33ad28aed915b9ad2904",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 343,
+    "text": "We turned Graffix into an MVP that helps people discover nearby artwork, connect with artists, and explore through ArtVenture.\n\nWorking within a tight timeline taught us to prioritize core features and balance creative ideas with what we could realistically build.\n\nUser testing helped us spot areas of confusion and refine our final mockups. Next, we\u2019d test with more artists and art lovers to see how Graffix works beyond the prototype.",
+    "blocks": [
+     {
+      "t": "P",
+      "html": "We turned Graffix into an MVP that helps people discover nearby artwork, connect with artists, and explore through ArtVenture.",
+      "x": 158,
+      "w": 300,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "Working within a tight timeline taught us to prioritize core features and balance creative ideas with what we could realistically build.",
+      "x": 570,
+      "w": 300,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "User testing helped us spot areas of confusion and refine our final mockups. Next, we\u2019d test with more artists and art lovers to see how Graffix works beyond the prototype.",
+      "x": 982,
+      "w": 300,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   }
+  ]
+ },
+ "favio": {
+  "url": "https://uxfol.io/preview/p/ae208820/3e3f8017",
+  "title": "Favio, City Deliveries That Fit Your Package",
+  "sections": [
+   {
+    "i": 0,
+    "id": "section-69bbf1ce7313a2fa007f3199",
+    "cls": "ufo-sec ufo-sec--navigation nav-overlay",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 118,
+    "text": "Home\nAbout\nOther Works",
+    "blocks": []
+   },
+   {
+    "i": 1,
+    "id": "section-6aebfe9c92df81163e3f8003",
+    "cls": "ufo-sec ufo-sec--mainheader ufo-sec--header-main",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 699,
+    "text": "Favio\nSame-day delivery progressive web app platform that promotes sustainable delivery options, giving the user the choice of a more affordable and environmentally friendly alternative.",
+    "blocks": [
+     {
+      "t": "H1",
+      "html": "<strong>Favio</strong>",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "100px"
+     },
+     {
+      "t": "H2",
+      "html": "Same-day delivery progressive web app platform that promotes sustainable delivery options, giving the user the choice of a more affordable and environmentally friendly alternative.",
+      "x": 126,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/favio-hero-full-f025fb0d-6d01-43db-befc-a6ead241eed6.webp",
+      "alt": "",
+      "x": 744,
+      "w": 570,
+      "h": 581,
+      "nw": 930,
+      "nh": 1700,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "id": "section-6aed774b116e481d26da653f",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 213,
+    "text": "Project Scope\n\nDevelop a responsive mobile/desktop progressive web app (PWA) utilizing camera and map feature.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Project Scope",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Develop a responsive mobile/desktop progressive web app (PWA) utilizing camera and map feature.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "id": "section-6aed77cd116e481d26dad33b",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 277,
+    "text": "Role\n\nResearch/User Interface Designer\n\nClient\n\nLangara College\n\nTimeline\n\n12 weeks",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Role",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Research/User Interface Designer",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H3",
+      "html": "Client",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Langara College",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H3",
+      "html": "Timeline",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "12 weeks",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "id": "section-6aed7899116e481d26db57b0",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 261,
+    "text": "Opportunity\n\nSame-day delivery is everywhere now, but there are few options for small packages. Sending them by car is expensive and bad for the environment.",
+    "blocks": [
+     {
+      "t": "H1",
+      "html": "Opportunity",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "56px"
+     },
+     {
+      "t": "P",
+      "html": "Same-day delivery is everywhere now, but there are few options for small packages. Sending them by car is expensive and bad for the environment.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "id": "section-6aed7899116e481d26db57b2",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 249,
+    "text": "High delivery cost per package\nLack of package size option\nNo sustainable delivery option",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "High delivery cost per package",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "H2",
+      "html": "Lack of package size option",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "H2",
+      "html": "No sustainable delivery option",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "id": "section-6aed7d1b116e481d26dc5539",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 241,
+    "text": "Our Solution\n\nFavio offers peer-to-peer delivery services for small businesses and casual users who want to quickly deliver their packages within the city.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Our Solution",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Favio offers peer-to-peer delivery services for small businesses and casual users who want to quickly deliver their packages within the city.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "id": "section-6aed7d7f116e481d26dc6851",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 999,
+    "text": "Package size customization\n\nSenders choose from preset sizes, from envelope to backpack, so they only pay for the space they need.\n\nCheaper Base Fare\n\nMatching small packages to bike and transit riders keeps prices lower than car delivery.\n\nEco-friendly Options\n\nSenders can pick an e-bike or transit rider and see the greener choice before they book.",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/uSp9FM14tiQJAZ7d.webp",
+      "alt": "Image gallery item",
+      "x": 161,
+      "w": 295,
+      "h": 639,
+      "nw": 387,
+      "nh": 839,
+      "cls": ""
+     },
+     {
+      "t": "H4",
+      "html": "Package size customization",
+      "x": 126,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Senders choose from preset sizes, from envelope to backpack, so they only pay for the space they need.",
+      "x": 126,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/pWuAHRrQS2Cyu5mD.webp",
+      "alt": "Image gallery item",
+      "x": 573,
+      "w": 295,
+      "h": 640,
+      "nw": 389,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "H4",
+      "html": "Cheaper Base Fare",
+      "x": 538,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Matching small packages to bike and transit riders keeps prices lower than car delivery.",
+      "x": 538,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/mCCIwqxM1J2oLrEv.webp",
+      "alt": "Image gallery item",
+      "x": 985,
+      "w": 295,
+      "h": 638,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "H4",
+      "html": "Eco-friendly Options",
+      "x": 950,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Senders can pick an e-bike or transit rider and see the greener choice before they book.",
+      "x": 950,
+      "w": 364,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "id": "section-6aed9705116e481d26e2ad49",
+    "cls": "ufo-sec ufo-sec--accordion",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 545,
+    "text": "Project phases\nResearch\n\nWe looked at how Uber, TaskRabbit and DoorDash handle small deliveries, and talked with several small-business owners about how they send packages around the city. The big takeaway: sending something small cost too much, and there was no greener option.\n\nConcepts\n\nWe sketched the sender and rider screens on paper first, then designed the main delivery and delivery history screens in more detail.\n\nRefinements\n\nTesting showed that senders wanted to see the price and arrival time side by side, and a clear step-by-step status after booking. We added both.\n\nPrototype\n\nWe built a clickable Figma prototype that works on both phone and desktop. On desktop, the map sits next to the booking form; on a phone, they stack.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Project phases",
+      "x": 126,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "H2",
+      "html": "Research",
+      "x": 538,
+      "w": 740,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "We looked at how Uber, TaskRabbit and DoorDash handle small deliveries, and talked with several small-business owners about how they send packages around the city. The big takeaway: sending something small cost too much, and there was no greener option.",
+      "x": 538,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Concepts",
+      "x": 538,
+      "w": 740,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "We sketched the sender and rider screens on paper first, then designed the main delivery and delivery history screens in more detail.",
+      "x": 538,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Refinements",
+      "x": 538,
+      "w": 740,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Testing showed that senders wanted to see the price and arrival time side by side, and a clear step-by-step status after booking. We added both.",
+      "x": 538,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Prototype",
+      "x": 538,
+      "w": 740,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "We built a clickable Figma prototype that works on both phone and desktop. On desktop, the map sits next to the booking form; on a phone, they stack.",
+      "x": 538,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "id": "section-6aed890e116e481d26dee996",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 344,
+    "text": "Competitor Analysis\n\nCompetitors in small package delivery space are Uber, TaskRabbit, and DoorDash. They offer similar services, but none of them includes all the listed features.\n\nFor affordability, Uber and TaskRabbit are on the expensive side, charging 14 CAD for a 10-minute delivery regardless of package size. DoorDash is more affordable but only drops off packages at local service offices. None of our competitors offer e-vehicle options for delivery.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "<strong>Competitor Analysis</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Competitors in small package delivery space are Uber, TaskRabbit, and DoorDash. They offer similar services, but none of them includes all the listed features.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "P",
+      "html": "For affordability, Uber and TaskRabbit are on the expensive side, charging 14 CAD for a 10-minute delivery regardless of package size. DoorDash is more affordable but only drops off packages at local service offices. None of our competitors offer e-vehicle options for delivery.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 10,
+    "id": "section-6aed912b116e481d26e08e62",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 796,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/2jrXR4Efes5x7EDH.webp",
+      "alt": "Feature comparison: Favio vs Uber, TaskRabbit and DoorDash on map, item details, scheduling, tracking, price and eco options",
+      "x": 126,
+      "w": 1188,
+      "h": 676,
+      "nw": 2801,
+      "nh": 1594,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 11,
+    "id": "section-6aed8a31116e481d26df2197",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 213,
+    "text": "Personas\n\nFavio has two kinds of users: senders who need a package moved across the city, and riders who deliver it by bike, e-bike or transit.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Personas",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Favio has two kinds of users: senders who need a package moved across the city, and riders who deliver it by bike, e-bike or transit.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 12,
+    "id": "section-6aed935c116e481d26e136ff",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 948,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/cjE6tv4EddNLm2h9.webp",
+      "alt": "Persona: Maya Patel, small business owner, with her goals and frustrations",
+      "x": 344,
+      "w": 752,
+      "h": 752,
+      "nw": 2400,
+      "nh": 2400,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_Luca_Martinez_Square-c2301242-c766-46cc-b0f3-3a964a15260d.webp",
+      "alt": "Persona: Luca Martinez, International Student and delivery rider, goals and frustrations\\.",
+      "x": 1520,
+      "w": 0,
+      "h": 0,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 13,
+    "id": "section-6aed9749116e481d26e2d083",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 288,
+    "text": "User Flow\n\nSenders and riders each have their own flow.\n\nRiders pick up packages and manage their deliveries, while senders create delivery requests. Both can see their delivery history and set up a profile.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User Flow",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Senders and riders each have their own flow.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "P",
+      "html": "Riders pick up packages and manage their deliveries, while senders create delivery requests. Both can see their delivery history and set up a profile.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 14,
+    "id": "section-6aed9749116e481d26e2d085",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 776,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/New-Userflow-24-May-58fe6f9e-9b90-4c73-91fe-1cb4ac8cfb4b.webp",
+      "alt": "userflow",
+      "x": 332,
+      "w": 776,
+      "h": 656,
+      "nw": 2880,
+      "nh": 2434,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 15,
+    "id": "section-6af24c6eacb9964083c26ca0",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 457,
+    "text": "UI Design\n\nFavio\u2019s final screens were refined in Figma after user research. The goal was to make local deliveries easy to book and track on both desktop and mobile.\n\nVisual style. A light background and green teal give Favio a fresh look and reflect its focus on sustainable delivery. Yellow highlights key actions, and vehicle illustrations make courier options easy to tell apart.\n\nDesign guidelines. Uni Neue gives the interface a consistent look. Buttons, fields, and icons follow the same patterns across screens so familiar actions are easy to spot.\n\nPlatforms. On desktop, the map sits beside the booking form. On mobile, the sections stack to fit a smaller screen.\n\nWhat testing shaped. Price and estimated arrival time appear together so senders can compare couriers before booking. After booking, a checklist shows the delivery\u2019s progress and flags any delays.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "UI Design",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Favio\u2019s final screens were refined in Figma after user research. The goal was to make local deliveries easy to book and track on both desktop and mobile.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p><strong>Visual style.</strong> A light background and green teal give Favio a fresh look and reflect its focus on sustainable delivery. Yellow highlights key actions, and vehicle illustrations make courier options easy to tell apart.</p></li><li><p><strong>Design guidelines.</strong> Uni Neue gives the interface a consistent look. Buttons, fields, and icons follow the same patterns across screens so familiar actions are easy to spot.</p></li><li><p><strong>Platforms.</strong> On desktop, the map sits beside the booking form. On mobile, the sections stack to fit a smaller screen.</p></li><li><p><strong>What testing shaped.</strong> Price and estimated arrival time appear together so senders can compare couriers before booking. After booking, a checklist shows the delivery\u2019s progress and flags any delays.</p></li>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 16,
+    "id": "section-6af24c6eacb9964083c26ca5",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 441,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_Brand_Identity-a449c88c-692e-4eae-8559-c4c97856f59b.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 2880,
+      "nh": 1620,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_UI_Components-aa2767a2-4bed-4def-8957-5385ec7558a1.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 744,
+      "w": 570,
+      "h": 321,
+      "nw": 2880,
+      "nh": 1620,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 17,
+    "id": "section-6aed9a70116e481d26e39c4e",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 241,
+    "text": "Wireframes\n\nWe started with paper sketches. Then we designed the main delivery and delivery history screens, and split the rest of the mid-fidelity screens across the team.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Wireframes",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We started with paper sketches. Then we designed the main delivery and delivery history screens, and split the rest of the mid-fidelity screens across the team.",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 18,
+    "id": "section-6aed9ff6116e481d26e5b1e4",
+    "cls": "ufo-sec ufo-sec--dividerline",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 88,
+    "text": "Choose a user type and create an account",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Choose a user type and create an account",
+      "x": 126,
+      "w": 450,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     }
+    ]
+   },
+   {
+    "i": 19,
+    "id": "section-6aed9bc6116e481d26e47ae5",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 573,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/4Zf4OaQtjiUEkZSe.webp",
+      "alt": "Image gallery item",
+      "x": 216,
+      "w": 597,
+      "h": 373,
+      "nw": 1728,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/2-Login-Sende1r-a66d51b3-d742-41a2-8f2e-9d1298ef7db3.webp",
+      "alt": "Image gallery item",
+      "x": 975,
+      "w": 211,
+      "h": 457,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 20,
+    "id": "section-6af154fada886f6f1f229127",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 573,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/jlptv8heINqRYf6N.webp",
+      "alt": "Image gallery item",
+      "x": 216,
+      "w": 597,
+      "h": 373,
+      "nw": 1728,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/kHO8jas2E9eMmEOq.webp",
+      "alt": "Image gallery item",
+      "x": 975,
+      "w": 211,
+      "h": 459,
+      "nw": 389,
+      "nh": 844,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 21,
+    "id": "section-6af155bbda886f6f1f22d77d",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 148,
+    "text": "First, the users must decide whether to log in as a sender or a rider.",
+    "blocks": [
+     {
+      "t": "P",
+      "html": "<span>First, the users must decide whether to log in as a sender or a rider.</span>",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 22,
+    "id": "section-6af1579eda886f6f1f2353d6",
+    "cls": "ufo-sec ufo-sec--header",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "User: Rider",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User: Rider",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 23,
+    "id": "section-6af157b6da886f6f1f236474",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 176,
+    "text": "Delivery Process\n\nWe designed the rider screens for phones first, since riders are usually on the go.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "<strong>Delivery Process</strong>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We designed the rider screens for phones first, since riders are usually on the go.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 24,
+    "id": "section-6aed9a70116e481d26e39c53",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 555,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/gallery/3-Driver-Home-2-873d51d9-689c-4822-aff8-a8d3a7506625.webp",
+      "alt": "After logging in, the rider turns on their availability\\. They can see deliveries in progress and completed ones here",
+      "x": 147,
+      "w": 179,
+      "h": 387,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/4-Recived_Delivery_Request-960b8975-cedb-4c06-a730-64a08f3074e5.webp",
+      "alt": "When a sender makes a request, the details pop up and the rider can accept or decline it\\.",
+      "x": 389,
+      "w": 179,
+      "h": 387,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/7-Delivery_complete-Notificatopn-09d16ed2-6777-4595-a252-3b9978f4ad36.webp",
+      "alt": "The rider updates each step of the delivery using a simple checklist\\.",
+      "x": 631,
+      "w": 179,
+      "h": 387,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/8-Send-proof-pic-cb367c42-1a74-423a-8904-9b2ff5b84db5.webp",
+      "alt": "After dropping off the package, the rider takes a photo as proof of delivery\\.",
+      "x": 872,
+      "w": 179,
+      "h": 387,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/gallery/10-recieve-payment-d3a05345-bcba-4e27-b087-07ffae9e9fa8.webp",
+      "alt": "Confirmation message appears after delivery is done\\.",
+      "x": 1114,
+      "w": 179,
+      "h": 387,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 25,
+    "id": "section-6af15dd0da886f6f1f251c48",
+    "cls": "ufo-sec ufo-sec--accordion",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 542,
+    "text": "Step 1\n\nAfter logging in, the rider turns on their availability. They can see deliveries in progress and completed ones here.\n\nStep 2\n\nWhen a sender makes a request, the details pop up and the rider can accept or decline it.\n\nStep 3\n\nThe rider updates each step of the delivery using a simple checklist.\n\nStep 4\n\nAfter dropping off the package, the rider takes a photo as proof of delivery.\n\nStep 5\n\nConfirmation message appears after delivery is done.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "Step 1",
+      "x": 126,
+      "w": 1152,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "After logging in, the rider turns on their availability. They can see deliveries in progress and completed ones here.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Step 2",
+      "x": 126,
+      "w": 1152,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "When a sender makes a request, the details pop up and the rider can accept or decline it.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Step 3",
+      "x": 126,
+      "w": 1152,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "The rider updates each step of the delivery using a simple checklist.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Step 4",
+      "x": 126,
+      "w": 1152,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "After dropping off the package, the rider takes a photo as proof of delivery.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "Step 5",
+      "x": 126,
+      "w": 1152,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Confirmation message appears after delivery is done.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 26,
+    "id": "section-6af16010da886f6f1f25f866",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 176,
+    "text": "Scenario: Expecting Delay\n\nWe also designed a flow for when a delivery is running late. The rider enters how many minutes late it will be and picks a reason.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "<span><strong>Scenario: Expecting Delay</strong></span>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We also designed a flow for when a delivery is running late. The rider enters how many minutes late it will be and picks a reason.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 27,
+    "id": "section-6af16057da886f6f1f2617f4",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 673,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/7-Delivery_complete-Notificatopn-054487fb-d2ac-4aab-8902-823d3279bccf.webp",
+      "alt": "The rider taps the \"Expecting delay\" button\\.",
+      "x": 153,
+      "w": 228,
+      "h": 493,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/5-Input-delay-expectation-190bbe2f-9836-4f0c-a200-adc34b874607.webp",
+      "alt": "Type in the expected delay minutes\\.",
+      "x": 455,
+      "w": 228,
+      "h": 493,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/5-Input-delay-expectation1-c14590ca-1d91-427d-a957-52d05d13179a.webp",
+      "alt": "Select the delay reason in dropdown menu and confirm",
+      "x": 757,
+      "w": 228,
+      "h": 493,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/ZQ6ulFNRp8o83wVu.webp",
+      "alt": "A delay notice shows up on both the rider's and the sender's screens\\.",
+      "x": 1059,
+      "w": 228,
+      "h": 493,
+      "nw": 390,
+      "nh": 844,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 28,
+    "id": "section-6af15d53da886f6f1f250a9a",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 256,
+    "text": "1\n\nThe rider taps the \"Expecting delay\" button.\n\n2\n\nType in the expected delay minutes.\n\n3\n\nSelect the delay reason in dropdown menu and confirm.\n\n4\n\nA delay notice shows up on both the rider's and the sender's screens.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "1",
+      "x": 126,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "The rider taps the \"Expecting delay\" button.",
+      "x": 126,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "2",
+      "x": 435,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Type in the expected delay minutes.",
+      "x": 435,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "3",
+      "x": 744,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "Select the delay reason in dropdown menu and confirm.",
+      "x": 744,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H2",
+      "html": "4",
+      "x": 1053,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "A delay notice shows up on both the rider's and the sender's screens.",
+      "x": 1053,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 29,
+    "id": "section-6af232d4acb9964083b8cff6",
+    "cls": "ufo-sec ufo-sec--header",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "User: Sender",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User: Sender",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 30,
+    "id": "section-6af2330eacb9964083b8e2b2",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 233,
+    "text": "Delivery Process\n\nFor the sender delivery screens, we want the users to be able to complete the whole delivery process in one single page and the mobile version will be scrollable. The sender will be able to make delivery request once the form is completed properly.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "<span><strong>Delivery Process</strong></span>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "<span>For the sender delivery screens, we want the users to be able to complete the whole delivery process in one single page and the mobile version will be scrollable. The sender will be able to make delivery request once the form is completed properly.</span>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 31,
+    "id": "section-6af238aeacb9964083ba9194",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 849,
+    "text": "Delivery Request",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/8ruwiz7v8dHLMO5J.webp",
+      "alt": "Sender booking page: delivery form, map, and courier options",
+      "x": 126,
+      "w": 570,
+      "h": 729,
+      "nw": 773,
+      "nh": 989,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_01_Delivery_Request-22b21ac1-5d01-48bd-86f1-51bb82757c57.webp",
+      "alt": "Delivery Request",
+      "x": 744,
+      "w": 570,
+      "h": 347,
+      "nw": 2880,
+      "nh": 1752,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     },
+     {
+      "t": "OL",
+      "html": "<li><p>Delivery Request</p></li>",
+      "x": 744,
+      "w": 570,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 32,
+    "id": "section-6af239e3acb9964083bb2c74",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 822,
+    "text": "Rider Confirmation",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_02_Rider_Confirmation-5e26471b-432e-4d62-91b6-c16322846efa.webp",
+      "alt": "Rider Confirmation",
+      "x": 344,
+      "w": 752,
+      "h": 564,
+      "nw": 2880,
+      "nh": 1752,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_03_Tracking_Progress-fbe29873-a8c1-4cff-a10a-9a505b83142f.webp",
+      "alt": "Tracking Progess",
+      "x": 1520,
+      "w": 0,
+      "h": 0,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aebfe9c92df81163e3f8017/section-media/Favio_04_Expected_Delay-0e70bdf1-8d04-46b0-aea0-33dd01694ceb.webp",
+      "alt": "Expected Delay",
+      "x": 2320,
+      "w": 0,
+      "h": 0,
+      "nw": 0,
+      "nh": 0,
+      "cls": ""
+     },
+     {
+      "t": "OL",
+      "html": "<li><p>Rider Confirmation</p></li>",
+      "x": 332,
+      "w": 776,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 33,
+    "id": "section-6aebfe9c92df81163e3f8009",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 495,
+    "text": "Learnings\n\nIs the cost justified? Speed is just one aspect of the choice. When the price and arrival time are displayed simultaneously, senders are better able to determine if paying for a quicker service is worthwhile.\n\nA dot on a map only tells part of the story. It is easier to see what has happened, what is happening right now, and what will happen next when you have a basic checklist.\n\nToday's delivery may resemble yesterday's for a small business. Shop owners can avoid entering the same information by making order history and reordering easily accessible.\n\nNext Steps\n\nMake package size easier to judge. Use familiar examples like an envelope, a shoebox, or a backpack so senders can choose a size without guessing.\n\nShow the trade-offs at a glance. Put estimated cost, arrival time, and carbon emissions side by side so senders can see what changes when they choose a different courier.\n\nTest the new courier comparison. Watch how long it takes senders to choose and where they tap by mistake. Use those moments to make the options easier to compare.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Learnings",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p><strong>Is the cost justified?</strong> Speed is just one aspect of the choice. When the price and arrival time are displayed simultaneously, senders are better able to determine if paying for a quicker service is worthwhile.</p></li><li><p>A dot on a map only tells part of the story. It is easier to see what has happened, what is happening right now, and what will happen next when you have a basic checklist.</p></li><li><p>Today's delivery may resemble yesterday's for a small business. Shop owners can avoid entering the same information by making order history and reordering easily accessible.</p></li>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "H3",
+      "html": "Next Steps",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "UL",
+      "html": "<li><p><strong>Make package size easier to judge.</strong> Use familiar examples like an envelope, a shoebox, or a backpack so senders can choose a size without guessing.</p></li><li><p><strong>Show the trade-offs at a glance.</strong> Put estimated cost, arrival time, and carbon emissions side by side so senders can see what changes when they choose a different courier.</p></li><li><p><strong>Test the new courier comparison.</strong> Watch how long it takes senders to choose and where they tap by mistake. Use those moments to make the options easier to compare.</p></li>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 34,
+    "id": "section-6aebfe9c92df81163e3f800d",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 344,
+    "text": "Business Impact\n\nPotential Business Impact\n\nFavio gives individuals and small businesses more flexibility when sending small packages across the city. Matching each package\u2019s size and weight to a suitable courier could help keep costs down and make options like bikes and transit easier to choose. Rider assignment notifications and live tracking could also reduce support requests by answering a common question: \u201cWhere\u2019s my package?\u201d",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Business Impact",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "<strong>Potential Business Impact</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     },
+     {
+      "t": "P",
+      "html": "Favio gives individuals and small businesses more flexibility when sending small packages across the city. Matching each package\u2019s size and weight to a suitable courier could help keep costs down and make options like bikes and transit easier to choose. Rider assignment notifications and live tracking could also reduce support requests by answering a common question: \u201cWhere\u2019s my package?\u201d",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "20px"
+     }
+    ]
+   },
+   {
+    "i": 35,
+    "id": "section-6af242faacb9964083be8f71",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 488,
+    "text": "Check out the prototype\n\nVisit Favio",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://embed.figma.com/proto/q6hb7TULKvbZAwvLGEbPES/Favio-Wireframes?node-id=1497-19006&viewport=1225%2C4113%2C0.19&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1070%3A6983&show-proto-sidebar=1&page-id=1070%3A6860&embed-host=share"
+     },
+     {
+      "t": "P",
+      "html": "Check out the prototype",
+      "x": 126,
+      "w": 570,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "14px"
+     },
+     {
+      "t": "BTN",
+      "label": "Visit Favio",
+      "href": "https://favio.vercel.app/"
+     }
+    ]
+   }
+  ]
+ },
+ "sprout": {
+  "url": "https://uxfol.io/preview/p/ae208820/4d19a5b4",
+  "title": "Sprout \u2013 Gardening Made Simple",
+  "sections": [
+   {
+    "i": 0,
+    "id": "section-69bbf1ce7313a2fa007f3199",
+    "cls": "ufo-sec ufo-sec--navigation nav-overlay",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 118,
+    "text": "Home\nAbout\nOther Works",
+    "blocks": []
+   },
+   {
+    "i": 1,
+    "id": "section-6adefab77adb1b284d19a5b0",
+    "cls": "ufo-sec ufo-sec--mainheader ufo-sec--header-main",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 747,
+    "text": "Sprout\nSow and grow your farming goals",
+    "blocks": [
+     {
+      "t": "H1",
+      "html": "<span style=\"color: rgb(87, 203, 98);\">Sprout</span>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "90px"
+     },
+     {
+      "t": "H2",
+      "html": "<span style=\"color: rgb(87, 203, 98);\">Sow and grow your farming goals</span>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "40px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/sprout-hero-safe-8a31ddf3-1131-4ac3-ac9c-e49b600801a2.webp",
+      "alt": "",
+      "x": 847,
+      "w": 467,
+      "h": 512,
+      "nw": 540,
+      "nh": 760,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "id": "section-6ae2ab504888a971597dfc24",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 144,
+    "text": "Sprout is a web app that helps new gardeners decide what to grow, when to plant it, and how to care for it, using local weather and personalized tips.",
+    "blocks": [
+     {
+      "t": "P",
+      "html": "Sprout is a web app that helps new gardeners decide what to grow, when to plant it, and how to care for it, using local weather and personalized tips.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "id": "section-6ae04d7ba163a230266b2c96",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 264,
+    "text": "Role\n\nLead UX designer\n\nOutput\n\nResponsive Web App\n\nTimeline\n\n12 weeks",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "Role",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Lead UX designer",
+      "x": 158,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "Output",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Responsive Web App",
+      "x": 570,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "Timeline",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "12 weeks",
+      "x": 982,
+      "w": 300,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "id": "section-6aec080a92df81163e41c311",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 219,
+    "text": "My contribution\n\nI worked on user research, defining the problem, exploring ideas, designing user flows and wireframes, and developing the final interface. I also contributed to the UI library and used feedback from usability testing to improve the design.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "<strong>My contribution</strong>",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "I worked on user research, defining the problem, exploring ideas, designing user flows and wireframes, and developing the final interface. I also contributed to the UI library and used feedback from usability testing to improve the design.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "id": "section-6adefab77adb1b284d19a5b3",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 247,
+    "text": "Problem\n\nGrowing crops can be challenging, even for experienced hobbyists. Factors such as seasonal changes, daily weather variations, soil conditions, and resource availability all play a significant role in the process.\n\nSolution\n\nWith Sprout, you'll receive user-friendly guidance to navigate these challenges and maximize your yield. It gives you personalized tips and real-time advice to ensure your crops thrive.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<span style=\"color: var(--paletteColor1);\">Problem</span>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Growing crops can be challenging, even for experienced hobbyists. Factors such as seasonal changes, daily weather variations, soil conditions, and resource availability all play a significant role in the process.",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "<span style=\"color: var(--paletteColor1);\">Solution</span>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "With Sprout, you'll receive user-friendly guidance to navigate these challenges and maximize your yield. It gives you personalized tips and real-time advice to ensure your crops thrive.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "id": "section-6ae04ffda163a230266b80be",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 273,
+    "text": "Project Overview\n\nSprout started with a simple problem: growing your own food shouldn't require searching through dozens of websites just to figure out what to plant.\n\nOur research showed that home gardeners often struggled to find advice that matched their space, local weather, and experience level. We designed Sprout to bring crop recommendations, growing guidance, and weather information into one place, helping gardeners spend less time searching and more time growing.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Project Overview",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Sprout started with a simple problem: growing your own food shouldn't require searching through dozens of websites just to figure out what to plant.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "Our research showed that home gardeners often struggled to find advice that matched their space, local weather, and experience level. We designed Sprout to bring crop recommendations, growing guidance, and weather information into one place, helping gardeners spend less time searching and more time growing.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "id": "section-6aec097b92df81163e421c31",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 306,
+    "text": "Understanding User Needs\n\nWe looked at two types of gardeners: people growing their first crops at home and community gardeners working with shared spaces.\n\nBoth had different starting points, but one problem kept coming up: finding useful growing advice meant jumping between different sources.\n\nThat helped us narrow our focus. Instead of building another gardening information library, we wanted Sprout to help people make practical decisions: what to grow, when to plant, and how to care for their crops.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<strong>Understanding User Needs</strong>",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "We looked at two types of gardeners: people growing their first crops at home and community gardeners working with shared spaces.",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "Both had different starting points, but one problem kept coming up: finding useful growing advice meant jumping between different sources.",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "That helped us narrow our focus. Instead of building another gardening information library, we wanted Sprout to help people make practical decisions: what to grow, when to plant, and how to care for their crops.",
+      "x": 126,
+      "w": 1085,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "id": "section-6ae0505da163a230266b8d39",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 224,
+    "text": "Home gardeners\n\nneed clear guidance on how to grow their crops successfully so they can avoid wasting time, money, and resources.\n\nCommunity gardeners\n\nneed help choosing crops that suit their shared garden's conditions because they have limited control over the growing environment.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "Home gardeners",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "need clear guidance on how to grow their crops successfully so they can avoid wasting time, money, and resources.",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "Community gardeners",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "need help choosing crops that suit their shared garden's conditions because they have limited control over the growing environment.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "id": "section-6ae05227a163a230266c000d",
+    "cls": "ufo-sec ufo-sec--process",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 120,
+    "text": "1\nEmpathize\n2\nDefine\n3\nIdeate\n4\nDesign\n5\nTest",
+    "blocks": []
+   },
+   {
+    "i": 10,
+    "id": "section-6ae057eda163a230266d9730",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 631,
+    "text": "Empathy Map\n\nThrough empathy mapping, we explored what users see, do, think, and struggle with. We found that users are interested in sustainable gardening but lack experience, struggle with changing weather, and need guidance on choosing and growing the right crops.\n\nHow Might We?\n\nThrough the How Might We activity, we turned user challenges into opportunities. We explored how to choose suitable crops, find the best planting times, manage pests, and make better use of limited space. These ideas helped us shape Sprout's key features.",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/ysQUW9lFqvizXDXM.webp",
+      "alt": "Image alt tag",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 1665,
+      "nh": 937,
+      "cls": "aspect-ratio-Original"
+     },
+     {
+      "t": "H3",
+      "html": "Empathy Map",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Through empathy mapping, we explored what users see, do, think, and struggle with. We found that users are interested in sustainable gardening but lack experience, struggle with changing weather, and need guidance on choosing and growing the right crops.",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/COtGACCC4Tc7qwWk.webp",
+      "alt": "Image alt tag",
+      "x": 744,
+      "w": 570,
+      "h": 328,
+      "nw": 1485,
+      "nh": 856,
+      "cls": "aspect-ratio-Original"
+     },
+     {
+      "t": "H3",
+      "html": "How Might We?",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Through the <em>How Might We</em> activity, we turned user challenges into opportunities. We explored how to choose suitable crops, find the best planting times, manage pests, and make better use of limited space. These ideas helped us shape Sprout's key features.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 11,
+    "id": "section-6ae05cbaa163a230266f0ea4",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 426,
+    "text": "User Journey\n\nGrowing a tomato sounds simple, right? But for a beginner, where do you even start? Which variety should you choose? What tools do you need? And how do you keep it alive?\n\nWe mapped the journey of a first-time gardener, following each step from researching beginner-friendly plants and buying supplies to preparing the soil, planting seeds, and harvesting crops.\n\nThe journey revealed how much a beginner relies on searching different sources for advice, especially when choosing plants, dealing with unpredictable weather, and knowing when to harvest.\n\nThis led us to explore how Sprout could bring crop recommendations, growing instructions, and weather guidance into one place, reducing the guesswork for first-time gardeners.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User Journey",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Growing a tomato sounds simple, right? But for a beginner, where do you even start? Which variety should you choose? What tools do you need? And how do you keep it alive?",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "We mapped the journey of a first-time gardener, following each step from researching beginner-friendly plants and buying supplies to preparing the soil, planting seeds, and harvesting crops.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "The journey revealed how much a beginner relies on searching different sources for advice, especially when choosing plants, dealing with unpredictable weather, and knowing when to harvest.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "This led us to explore how Sprout could bring crop recommendations, growing instructions, and weather guidance into one place, reducing the guesswork for first-time gardeners.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 12,
+    "id": "section-6ae05cbaa163a230266f0ea6",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 815,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Beginner_Gardening_Growth_Loop-ba79ce6e-9d4b-4d63-b640-7ef8a75cdf6f.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 755,
+      "nw": 1573,
+      "nh": 1000,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 13,
+    "id": "section-6ae06510a163a2302671c16b",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "text": "Personas\n\nTwo gardeners, different starting points. One is planting her first vegetable garden and needs help choosing crops and tools. The other wants to find the right crop for her community garden and connect with fellow growers. Both need clear guidance to grow with confidence.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Personas",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "<strong>Two gardeners, different starting points.</strong> One is planting her first vegetable garden and needs help choosing crops and tools. The other wants to find the right crop for her community garden and connect with fellow growers. Both need clear guidance to grow with confidence.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 14,
+    "id": "section-6ae06510a163a2302671c16f",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 441,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/nWw6185gibTElQi8.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 1672,
+      "nh": 940,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Community_gardener_persona_profile-1-92fbc5ba-15cc-4c5d-9df0-cf93ff732747.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 744,
+      "w": 570,
+      "h": 321,
+      "nw": 1672,
+      "nh": 941,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 15,
+    "id": "section-6ae2665a4888a97159699203",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 164,
+    "text": "These are the features we built to address these user needs",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "These are the features we built to address these user needs",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     }
+    ]
+   },
+   {
+    "i": 16,
+    "id": "section-6ae26e874888a971596da229",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1240483164?autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 17,
+    "id": "section-6ae270c14888a971596e2275",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 200,
+    "text": "1. Crop Suggestion and Yield Prediction\n\nGenerates a crop suggestion and yield prediction based on the planting conditions (time of planting, location, soil conditions) indicated by the user.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "1. Crop Suggestion and Yield Prediction",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Generates a crop suggestion and yield prediction based on the planting conditions (time of planting, location, soil conditions) indicated by the user.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 18,
+    "id": "section-6ae2711e4888a971596e32b7",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1240483764?autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 19,
+    "id": "section-6ae27a0c4888a97159707265",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 200,
+    "text": "2. Crop Guide\n\nUsers can check crops' ideal planting conditions, ideal fertilizer composition, resources needed to grow them, and growing tips.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "2. Crop Guide",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Users can check crops' ideal planting conditions, ideal fertilizer composition, resources needed to grow them, and growing tips.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 20,
+    "id": "section-6ae278c44888a9715970144c",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 794,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IFRAME",
+      "src": "https://player.vimeo.com/video/1240484148?autoplay=1&autoplay=1&muted=1&loop=1"
+     }
+    ]
+   },
+   {
+    "i": 21,
+    "id": "section-6ae27abc4888a97159708a3d",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 200,
+    "text": "3. Weather Forecast\n\nSprout provides users with a detailed 15-day weather forecast, crop tips, and personalized weather alerts so they can protect their crops from drastic weather changes.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "3. Weather Forecast",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Sprout provides users with a detailed 15-day weather forecast, crop tips, and personalized weather alerts so they can protect their crops from drastic weather changes.",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 22,
+    "id": "section-6ae285bb4888a97159732695",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 209,
+    "text": "User Flows\n\nWe mapped the steps from choosing a crop to planting it, helping gardeners find their next step without the guesswork.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "User Flows",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We mapped the steps from choosing a crop to planting it, helping gardeners find their next step without the guesswork.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 23,
+    "id": "section-6ae283774888a97159729af3",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 676,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Navigation_16x9-9945769e-0c76-4f94-a2ec-72b514ac8dbd.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 308,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Search_16x9-93ad604b-a96f-4417-bde9-5303ae0f9cfb.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 1204,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Suggestion_16x9-ac12f38e-5c8e-47c9-8699-e0fe916f6b01.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 2100,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Navigation_16x9-9945769e-0c76-4f94-a2ec-72b514ac8dbd.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 2996,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Search_16x9-93ad604b-a96f-4417-bde9-5303ae0f9cfb.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 3892,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Suggestion_16x9-ac12f38e-5c8e-47c9-8699-e0fe916f6b01.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 4788,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Navigation_16x9-9945769e-0c76-4f94-a2ec-72b514ac8dbd.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 5684,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Search_16x9-93ad604b-a96f-4417-bde9-5303ae0f9cfb.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 6580,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_Crop_Suggestion_16x9-ac12f38e-5c8e-47c9-8699-e0fe916f6b01.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": -588,
+      "w": 824,
+      "h": 464,
+      "nw": 1920,
+      "nh": 1080,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 24,
+    "id": "section-6ae28c414888a971597509e9",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "text": "UI Design\n\nSprout needed to feel as welcoming as a fresh start in the garden. Green connects to growth and gardening, while soft neutrals keep information easy to scan. Lexend headings and Inter body text create a clear hierarchy, and rounded components give the platform a friendly feel for gardeners getting started.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "UI Design",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Sprout needed to feel as welcoming as a fresh start in the garden. Green connects to growth and gardening, while soft neutrals keep information easy to scan. Lexend headings and Inter body text create a clear hierarchy, and rounded components give the platform a friendly feel for gardeners getting started.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 25,
+    "id": "section-6ae28afb4888a9715974af2b",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 441,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_brand_foundations_board-1-8413ef8b-f8f8-473a-8079-2c204c8a2f4e.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 126,
+      "w": 570,
+      "h": 321,
+      "nw": 1672,
+      "nh": 941,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Sprout_UI_library_board-2-c980a515-fc0c-4f12-955a-bdd0f93a6d0c.webp",
+      "alt": "Screen design displayed in a mockup",
+      "x": 744,
+      "w": 570,
+      "h": 321,
+      "nw": 1672,
+      "nh": 941,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 26,
+    "id": "section-6ae2b4614888a971598008d8",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 528,
+    "text": "Inspirations\nFirst Seedling\nGlyph\nIcons",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Sprout_Moodboard-7311619b-747d-4dcf-b9c8-357cd6cb93a9.webp",
+      "alt": "Image alt tag",
+      "x": 126,
+      "w": 261,
+      "h": 348,
+      "nw": 2066,
+      "nh": 2880,
+      "cls": "aspect-ratio-3_4 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Inspirations",
+      "x": 126,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Screenshot_2026-10-28_at_7.49.10_PM-5a9ab248-5994-4db7-903a-ad890fdc4b27.webp",
+      "alt": "Image alt tag",
+      "x": 435,
+      "w": 261,
+      "h": 348,
+      "nw": 1050,
+      "nh": 1050,
+      "cls": "aspect-ratio-3_4 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "First Seedling",
+      "x": 435,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Screenshot_2026-10-28_at_7.49.24_PM-a12397f8-9313-4b36-b4db-28157d1f9869.webp",
+      "alt": "Image alt tag",
+      "x": 744,
+      "w": 261,
+      "h": 348,
+      "nw": 1050,
+      "nh": 1050,
+      "cls": "aspect-ratio-3_4 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Glyph",
+      "x": 744,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Four_app_icons_on_warm_ivory-751efdb3-82fa-4b35-9947-225d9d04ae6f.webp",
+      "alt": "Image alt tag",
+      "x": 1053,
+      "w": 261,
+      "h": 348,
+      "nw": 1086,
+      "nh": 1448,
+      "cls": "aspect-ratio-3_4 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Icons",
+      "x": 1053,
+      "w": 261,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     }
+    ]
+   },
+   {
+    "i": 27,
+    "id": "section-6ae29a7d4888a9715978d3e9",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 256,
+    "text": "Wireframes\n\nWe turned our research findings into early sketches, focusing on how gardeners would choose crops, check the weather, and track their plants. In Figma, we developed these into low-fidelity wireframes to explore layouts and navigation. Testing and team reviews helped us refine the flow before bringing it to life with Sprout\u2019s colours, typography, and imagery in high-fidelity mockups.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Wireframes",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We turned our research findings into early sketches, focusing on how gardeners would choose crops, check the weather, and track their plants. In Figma, we developed these into low-fidelity wireframes to explore layouts and navigation. Testing and team reviews helped us refine the flow before bringing it to life with Sprout\u2019s colours, typography, and imagery in high-fidelity mockups.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 28,
+    "id": "section-6ae29a7d4888a9715978d3ee",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 841,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Mobile-020ccf8c-2b6d-4ca5-a1db-2406715ec9ac.webp",
+      "alt": "Image gallery item",
+      "x": 168,
+      "w": 298,
+      "h": 2065,
+      "nw": 320,
+      "nh": 2218,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/2-ba813f91-153e-45bd-847a-33c66f4bdb6c.webp",
+      "alt": "Image gallery item",
+      "x": 571,
+      "w": 298,
+      "h": 1241,
+      "nw": 320,
+      "nh": 1333,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/iPhone_14_Pro_-_6-331a185c-93f9-48fe-9c8f-150b70d72684.webp",
+      "alt": "Image gallery item",
+      "x": 974,
+      "w": 298,
+      "h": 951,
+      "nw": 393,
+      "nh": 1255,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 29,
+    "id": "section-6ae29eee4888a971597a4b9b",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 720,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Mobile_Done-8846c9fa-bc0f-4ac1-b7e1-7609efd7e115.webp",
+      "alt": "Image gallery item",
+      "x": 616,
+      "w": 208,
+      "h": 1808,
+      "nw": 320,
+      "nh": 2777,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/zdLObaoUbkzQkxVo.webp",
+      "alt": "Image gallery item",
+      "x": 1234,
+      "w": 208,
+      "h": 451,
+      "nw": 302,
+      "nh": 654,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/nfEkKAe0GhXrsqBm.webp",
+      "alt": "Image gallery item",
+      "x": 1852,
+      "w": 208,
+      "h": 453,
+      "nw": 302,
+      "nh": 656,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Mobile-bc9e8991-600f-435d-bbbe-55a4dcd88e3d.webp",
+      "alt": "Image gallery item",
+      "x": 2470,
+      "w": 208,
+      "h": 1236,
+      "nw": 320,
+      "nh": 1899,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 30,
+    "id": "section-6ae29e1b4888a9715979fc82",
+    "cls": "ufo-sec ufo-sec--gallery",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 751,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/k88vPM3I8w7DnHv8.webp",
+      "alt": "Image gallery item",
+      "x": 403,
+      "w": 634,
+      "h": 396,
+      "nw": 1535,
+      "nh": 959,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/cbuoBLGr2DQzfNdi.webp",
+      "alt": "Image gallery item",
+      "x": 1275,
+      "w": 634,
+      "h": 396,
+      "nw": 1535,
+      "nh": 959,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Crop_Profile_Done_01-571b22be-5f77-471f-9581-ee8b1679624d.webp",
+      "alt": "Image gallery item",
+      "x": 2147,
+      "w": 634,
+      "h": 814,
+      "nw": 1608,
+      "nh": 2065,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Crop_Selected_Done-fef92ea6-e408-47c1-b7e7-0e92b4821689.webp",
+      "alt": "Image gallery item",
+      "x": 3019,
+      "w": 634,
+      "h": 421,
+      "nw": 1600,
+      "nh": 1063,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/No_Crops-3a6d392c-a37b-4631-a38f-6f36e1395e88.webp",
+      "alt": "Image gallery item",
+      "x": 3891,
+      "w": 634,
+      "h": 502,
+      "nw": 1600,
+      "nh": 1267,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Alerts_Done-1fe9c68a-ed74-4bc2-b7ad-21e1d9883187.webp",
+      "alt": "Image gallery item",
+      "x": 4763,
+      "w": 634,
+      "h": 424,
+      "nw": 1600,
+      "nh": 1070,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/k88vPM3I8w7DnHv8.webp",
+      "alt": "Image gallery item",
+      "x": 5635,
+      "w": 634,
+      "h": 396,
+      "nw": 1535,
+      "nh": 959,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/cbuoBLGr2DQzfNdi.webp",
+      "alt": "Image gallery item",
+      "x": 6507,
+      "w": 634,
+      "h": 396,
+      "nw": 1535,
+      "nh": 959,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Crop_Profile_Done_01-571b22be-5f77-471f-9581-ee8b1679624d.webp",
+      "alt": "Image gallery item",
+      "x": 7379,
+      "w": 634,
+      "h": 814,
+      "nw": 1608,
+      "nh": 2065,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Crop_Selected_Done-fef92ea6-e408-47c1-b7e7-0e92b4821689.webp",
+      "alt": "Image gallery item",
+      "x": 8251,
+      "w": 634,
+      "h": 421,
+      "nw": 1600,
+      "nh": 1063,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/No_Crops-3a6d392c-a37b-4631-a38f-6f36e1395e88.webp",
+      "alt": "Image gallery item",
+      "x": 9123,
+      "w": 634,
+      "h": 502,
+      "nw": 1600,
+      "nh": 1267,
+      "cls": ""
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/gallery/Alerts_Done-1fe9c68a-ed74-4bc2-b7ad-21e1d9883187.webp",
+      "alt": "Image gallery item",
+      "x": -469,
+      "w": 634,
+      "h": 424,
+      "nw": 1600,
+      "nh": 1070,
+      "cls": ""
+     }
+    ]
+   },
+   {
+    "i": 31,
+    "id": "section-6ae2c0a94888a97159824528",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 314,
+    "text": "Testing, Learning, and Refining\n\nWe tested Sprout with three participants and reviewed the experience through cognitive walkthroughs and heuristic evaluations.\n\nThe biggest lesson wasn't that we needed more features. It was that some of the information we already had was harder to use than it needed to be.\n\nWe revisited three areas: making the weather forecast easier to scan, simplifying how crop information was displayed, and replacing pop-ups with full pages so users could move through the experience more comfortably.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Testing, Learning, and Refining",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "We tested Sprout with three participants and reviewed the experience through cognitive walkthroughs and heuristic evaluations.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "The biggest lesson wasn't that we needed more features. It was that some of the information we already had was harder to use than it needed to be.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "We revisited three areas: making the weather forecast easier to scan, simplifying how crop information was displayed, and replacing pop-ups with full pages so users could move through the experience more comfortably.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 32,
+    "id": "section-6ae2aed14888a971597eefd2",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 668,
+    "text": "Making Weather Easy to Read\n\nWe explored different ways to display the long-range forecast, choosing a layout that helps gardeners plan ahead and works well across screen sizes.\n\nMaking crop information easier to follow\n\nThe original card layout broke up the reading flow and left little room for longer content. I reorganized the page into a single-column layout with clearer grouping that adapts better to different screen sizes.\n\nGiving users room to navigate\n\nThe crop recommendation process initially used modals, which made it difficult for participants to move to other sections. I replaced them with full pages, keeping the main navigation accessible throughout the process.",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Sprout_UX_evolution_across_three_stages-3-5cbd6d88-4ac4-4750-b06f-ae7d921b9d11.webp",
+      "alt": "Image alt tag",
+      "x": 126,
+      "w": 364,
+      "h": 273,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": "aspect-ratio-4_3 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Making Weather Easy to Read",
+      "x": 126,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "We explored different ways to display the long-range forecast, choosing a layout that helps gardeners plan ahead and works well across screen sizes.",
+      "x": 126,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Sprout_UX_design_evolution-1-5cfdcf8f-91f2-4a76-8bb5-9fddfc1b3876.webp",
+      "alt": "Image alt tag",
+      "x": 538,
+      "w": 364,
+      "h": 273,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": "aspect-ratio-4_3 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Making crop information easier to follow",
+      "x": 538,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "The original card layout broke up the reading flow and left little room for longer content. I reorganized the page into a single-column layout with clearer grouping that adapts better to different screen sizes.",
+      "x": 538,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6adefab77adb1b284d19a5b4/section-media/Sprout_UX_evolution_Modal_to_full_page-2-c0cf86ae-23cd-44d0-9798-a88d66f9f51d.webp",
+      "alt": "Image alt tag",
+      "x": 950,
+      "w": 364,
+      "h": 273,
+      "nw": 1448,
+      "nh": 1086,
+      "cls": "aspect-ratio-4_3 ufo-entrance-pending"
+     },
+     {
+      "t": "H4",
+      "html": "Giving users room to navigate",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "The crop recommendation process initially used modals, which made it difficult for participants to move to other sections. I replaced them with full pages, keeping the main navigation accessible throughout the process.",
+      "x": 950,
+      "w": 364,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 33,
+    "id": "section-6aec067c92df81163e416b94",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 232,
+    "text": "Room to Grow \ud83c\udf31\n\nSprout taught me that a useful feature isn't necessarily an easy one to use. We had the information gardeners needed, but testing showed us where the presentation and navigation could be improved. With more time, I'd focus on testing with a wider group of gardeners and making the first-time experience easier to follow.",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Room to Grow \ud83c\udf31",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "P",
+      "html": "Sprout taught me that a useful feature isn't necessarily an easy one to use. We had the information gardeners needed, but testing showed us where the presentation and navigation could be improved. With more time, I'd focus on testing with a wider group of gardeners and making the first-time experience easier to follow.",
+      "x": 126,
+      "w": 1188,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 34,
+    "id": "section-6ae2bdc64888a9715981e433",
+    "cls": "ufo-sec ufo-sec--cards",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 504,
+    "text": "A promising start\n\nSprout\u2019s fresh UI and distinct look earned positive feedback from the panel.\n\nKeep learning from gardeners\n\nTest with more users to discover what works and where they get stuck\n\nMake the first visit count\n\nBuild onboarding that helps new users find their way and choose their first crop.\n\nTurn advice into action\n\nAdd visual planting guides so beginners can go from \u201cWhere do I start?\u201d to getting their hands dirty.",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "<strong>A promising start</strong>",
+      "x": 158,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Sprout\u2019s fresh UI and distinct look earned positive feedback from the panel.",
+      "x": 158,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "<strong>Keep learning from gardeners</strong>",
+      "x": 776,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Test with more users to discover what works and where they get stuck",
+      "x": 776,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "<strong>Make the first visit count</strong>",
+      "x": 158,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Build onboarding that helps new users find their way and choose their first crop.",
+      "x": 158,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H4",
+      "html": "<strong>Turn advice into action</strong>",
+      "x": 776,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Add visual planting guides so beginners can go from \u201cWhere do I start?\u201d to getting their hands dirty.",
+      "x": 776,
+      "w": 506,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 35,
+    "id": "section-6ae2bc5a4888a9715981c4d3",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 750,
+    "text": "",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/nSk6juuGfVOoTrX3.webp",
+      "alt": "",
+      "x": 126,
+      "w": 1188,
+      "h": 630,
+      "nw": 1723,
+      "nh": 913,
+      "cls": "aspect-ratio-undefined ufo-entrance-pend"
+     }
+    ]
+   }
+  ]
+ },
+ "about": {
+  "url": "https://uxfol.io/preview/p/ae208820/e954abce",
+  "title": "Mugdha Gupta's Portfolio",
+  "sections": [
+   {
+    "i": 0,
+    "id": "section-69bbf1ce7313a2fa007f3199",
+    "cls": "ufo-sec ufo-sec--navigation nav-overlay",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 118,
+    "text": "Home\nAbout\nOther Works",
+    "blocks": []
+   },
+   {
+    "i": 1,
+    "id": "section-683eba9de2a2267fd604e7f9",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 587,
+    "text": "Hello! I\u2019m Mugdha, a product designer.\n\nI\u2019m based in Vancouver. My journey has taken me from engineering to design, with a sketchbook never too far away. I enjoy figuring out how things work, what makes people tick, and how to turn a messy idea into something simple.",
+    "blocks": [
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954abce/section-media/mugdha-portrait-round-final-5baba188-1fa0-4b5e-b92e-b6ef6543fcfc.webp",
+      "alt": "",
+      "x": 126,
+      "w": 467,
+      "h": 467,
+      "nw": 1400,
+      "nh": 1400,
+      "cls": "aspect-ratio-undefined"
+     },
+     {
+      "t": "H1",
+      "html": "Hello! I\u2019m Mugdha, a product designer.",
+      "x": 744,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "56px"
+     },
+     {
+      "t": "P",
+      "html": "I\u2019m based in Vancouver. My journey has taken me from engineering to design, with a sketchbook never too far away. I enjoy figuring out how things work, what makes people tick, and how to turn a messy idea into something simple.",
+      "x": 744,
+      "w": 467,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "id": "section-6b0f8db80037a93b9edf3a42",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 279,
+    "text": "Want the full picture of what I\u2019ve worked on?\nDownload resume",
+    "blocks": [
+     {
+      "t": "H3",
+      "html": "Want the full picture of what I\u2019ve worked on?",
+      "x": 126,
+      "w": 776,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "36px"
+     },
+     {
+      "t": "BTN",
+      "label": "Download resume",
+      "href": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "id": "section-683eba9de2a2267fd604e7fa",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 449,
+    "text": "What I do when I'm not working\n\nOutside of design, I\u2019m often covered in paint, filling another sketchbook, or promising myself \u201cjust one more chapter.\u201d I also love hiking and running\u2014Vancouver keeps me happily out of breath. \ud83c\udfa8\ud83d\udcda\ud83c\udf32",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "What I do when I'm not working",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Outside of design, I\u2019m often covered in paint, filling another sketchbook, or promising myself \u201cjust one more chapter.\u201d I also love hiking and running\u2014Vancouver keeps me happily out of breath. \ud83c\udfa8\ud83d\udcda\ud83c\udf32",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "IMG",
+      "src": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aa9ed69613a2f26e954abce/cjlWNJINTJuFImOs.webp",
+      "alt": "",
+      "x": 847,
+      "w": 467,
+      "h": 329,
+      "nw": 2015,
+      "nh": 1421,
+      "cls": "aspect-ratio-undefined"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "id": "section-6aebc80a92df81163e32a553",
+    "cls": "ufo-sec ufo-sec--general",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 156,
+    "text": "Education",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "Education",
+      "x": 126,
+      "w": 1188,
+      "align": "center",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "id": "section-6aebc70792df81163e326119",
+    "cls": "ufo-sec ufo-sec--columns",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 339,
+    "text": "Web and Mobile App Design and Development, Post Graduate Diploma\n\nLangara College, Vancouver\n\nA two-year post-degree diploma focused on designing and building websites and mobile apps, from initial ideas to launch. The program covers UX design, visual design, front-end and back-end programming, and project management.\n\nElectronics and Communication Engineering, Bachelor's Degree\n\nBirla Institute of Technology, Mesra\n\nA bachelor\u2019s degree in Electronics and Communication Engineering, covering electronic systems, communication technologies, and programming. Through practical projects, I developed analytical thinking and problem-solving skills that now shape my approach to design.",
+    "blocks": [
+     {
+      "t": "H2",
+      "html": "<strong>Web and Mobile App Design and Development, Post Graduate Diploma</strong>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "<strong>Langara College, Vancouver</strong>",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "A two-year post-degree diploma focused on designing and building websites and mobile apps, from initial ideas to launch. The program covers UX design, visual design, front-end and back-end programming, and project management.",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "H2",
+      "html": "<strong>Electronics and Communication Engineering, Bachelor's Degree</strong>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "24px"
+     },
+     {
+      "t": "P",
+      "html": "<strong>Birla Institute of Technology, Mesra</strong>",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "P",
+      "html": "A bachelor\u2019s degree in Electronics and Communication Engineering, covering electronic systems, communication technologies, and programming. Through practical projects, I developed analytical thinking and problem-solving skills that now shape my approach to design.",
+      "x": 744,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "id": "section-6aebc53d92df81163e31c69a",
+    "cls": "ufo-sec ufo-sec--contactform",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "h": 701,
+    "text": "Get in touch!\n\nDo you have a product idea, want to discuss a project, or need a designer? Drop me an email!\n\nEmail\nName\nMessage\nSend email",
+    "blocks": [
+     {
+      "t": "H4",
+      "html": "Get in touch!",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "28px"
+     },
+     {
+      "t": "P",
+      "html": "Do you have a product idea, want to discuss a project, or need a designer? Drop me an email!",
+      "x": 126,
+      "w": 570,
+      "align": "left",
+      "color": "rgb(0, 0, 0)",
+      "fs": "16px"
+     },
+     {
+      "t": "BTN",
+      "label": "Send email",
+      "href": null
+     }
+    ]
+   }
+  ]
+ },
+ "home": {
+  "hero": {
+   "html": "<div><div contenteditable=\"true\" role=\"textbox\" translate=\"no\" class=\"tiptap ProseMirror\" tabindex=\"0\"><h1>Hi, I\u2019m Mugdha Gupta</h1><h2>A product designer crafting usable and delightful experiences</h2></div></div><!----><!---->",
+   "img": "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/6aa9ed69613a2f26e954abcb/section-media/mugdha-portrait-home-wide-87a30c63-3a4f-40fd-8be8-edda0fcab312.webp",
+   "social": [
+    "https://www.behance.net/mugdhagupta7",
+    "https://www.linkedin.com/in/mugdhagupta7/",
+    "https://www.instagram.com/the_wild.flower/"
+   ]
+  },
+  "cards": [
+   {
+    "title": "Guided Run Design",
+    "sub": "Real-time pacing for runners",
+    "imgs": [
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/uploads/processed/6aa9e3f9613a2f26e9518e1f/project/aeb07430-0c85-4ced-93c7-87ca93d3825c/thumbnail/guided-run-cover-amber-clean-0ec2a9df-5563-4345-95ff-e9e4f4474b7e.webp",
+      2200,
+      2200,
+      0,
+      0,
+      570,
+      570
+     ]
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "w": 570
+   },
+   {
+    "title": "Graffix",
+    "sub": "Let's Explore Local Creativity",
+    "imgs": [
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aa9ed69613a2f26e954ac18/PYCvTC7FP87Fnq06.webp",
+      440,
+      954,
+      77,
+      110,
+      188,
+      406
+     ],
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aa9ed69613a2f26e954ac18/I39BPtdgiigpnlfz.webp",
+      397,
+      861,
+      305,
+      53,
+      188,
+      406
+     ]
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "w": 570
+   },
+   {
+    "title": "Favio",
+    "sub": "Sustainable Same-Day Delivery",
+    "imgs": [
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/fxgF1D9Dbm5jw3hK.webp",
+      1728,
+      1080,
+      85,
+      160,
+      372,
+      233
+     ],
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6aebfe9c92df81163e3f8017/ubFA8kAQpIE5fdiE.webp",
+      389,
+      844,
+      377,
+      209,
+      107,
+      231
+     ]
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "w": 570
+   },
+   {
+    "title": "Sprout",
+    "sub": "Sow and grow your farming goals",
+    "imgs": [
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/aW99BZRFXEn06Os5.webp",
+      1600,
+      1000,
+      53,
+      124,
+      378,
+      213
+     ],
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/kJyv3xVYKW7o3UDK.webp",
+      320,
+      692,
+      339,
+      240,
+      160,
+      232
+     ],
+     [
+      "https://uxfolio-prod.s3.us-east-1.amazonaws.com/6aa9e3f9613a2f26e9518e1f/6adefab77adb1b284d19a5b4/b3QvebsvpbVTtcOl.webp",
+      320,
+      692,
+      453,
+      309,
+      85,
+      185
+     ]
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "w": 570
+   },
+   {
+    "imgs": [
+     [
+      "https://uxfol.io/dist/assets/generate-syDhCBjZ.svg",
+      283,
+      137,
+      56,
+      209,
+      180,
+      87
+     ],
+     [
+      "https://uxfol.io/dist/assets/start-from-scratch-DDCCJLDb.svg",
+      275,
+      137,
+      56,
+      318,
+      180,
+      87
+     ]
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "w": 570
+   }
+  ],
+  "footer": "Guided Run Design\nReal-time pacing for runners\nDesign thumbnail\nEdit case study\nGraffix\nLet's Explore Local Creativity\nDesign thumbnail\nEdit case study\nFavio\nSustainable Same-Day Delivery\nDesign thumbnail\nEdit case study\nSprout\nSow and grow your farming goals\nDesign thumbnail\nEdit case study\nAdd case study\nGenerate case study\nFrom Figma, files, or a prompt\nStart from scratch\nPick sections, then fill them in"
+ }
+}
