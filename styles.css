@@ -383,3 +383,6 @@ p,li{color:#000}
 .slide-ui .arrows{display:none}
 .dots button{cursor:pointer}
 .scroll-dots{display:flex;justify-content:center;margin-top:16px}
+/* all phone screens are fixed (no scrolling inside), as on UXfolio */
+.phone-screen{overflow:hidden!important}
+.phone-screen img{height:100%!important;object-fit:cover;object-position:top}
