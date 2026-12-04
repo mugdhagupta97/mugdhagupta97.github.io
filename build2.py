@@ -396,6 +396,9 @@ def render_section(s, ctx):
     return out + '</div></section>'
 
 # ---------------------------------------------------------------- chrome
+import hashlib
+VER = hashlib.md5((open(os.path.join(SRC, 'v2', 'styles.css'), 'rb').read() + open(os.path.join(SRC, 'v2', 'site.js'), 'rb').read())).hexdigest()[:8]
+
 FONTS = {
     'default': ('Lexend:wght@400;500;600;700', 'Lexend', 'Roboto'),
     'guided-run': ('Barlow+Condensed:wght@500;600;700', "'Barlow Condensed'", 'Inter'),
@@ -415,14 +418,14 @@ def head(title, desc, ctx, page='default', active=''):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <link rel="icon" href="{ctx}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{ctx}styles.css">
+<link rel="stylesheet" href="{ctx}styles.css?v={VER}">
 <style>:root{{--hf:{hfont},Lexend,system-ui,sans-serif;--bf:{bfont},system-ui,sans-serif}}</style>
 </head>
 <body class="page-{page}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="navbar">
-    <a class="logo" href="{ctx}index.html" aria-label="Mugdha Gupta, home">Mugdha Gupta</a>
+    <a class="logo" href="{ctx}index.html" aria-label="Mugdha Gupta, home">Mugdha</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav aria-label="Main">
       <a class="flip{' on' if active == 'home' else ''}" href="{ctx}index.html" data-text="Home"><span>Home</span></a>
@@ -465,7 +468,7 @@ def foot(ctx):
   </div>
 </footer>
 </main>
-<script src="{ctx}site.js" defer></script>
+<script src="{ctx}site.js?v={VER}" defer></script>
 </body>
 </html>
 '''
