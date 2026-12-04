@@ -64,14 +64,28 @@
     }
     root.querySelector('.prev').addEventListener('click', () => go(i - 1));
     root.querySelector('.next').addEventListener('click', () => go(i + 1));
-    let sx = null;
-    track.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
-    track.addEventListener('touchend', e => {
+    /* swipe / drag (touch and mouse) */
+    let sx = null, dragged = false;
+    track.addEventListener('pointerdown', e => { sx = e.clientX; dragged = false; });
+    track.addEventListener('pointermove', e => { if (sx !== null && Math.abs(e.clientX - sx) > 8) dragged = true; });
+    const end = e => {
       if (sx === null) return;
-      const dx = e.changedTouches[0].clientX - sx;
+      const dx = e.clientX - sx; sx = null;
       if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1));
-      sx = null;
-    });
+    };
+    track.addEventListener('pointerup', end);
+    track.addEventListener('pointercancel', () => { sx = null; });
+    track.addEventListener('dragstart', e => e.preventDefault());
+    /* trackpad sideways swipe */
+    let lock = 0;
+    root.addEventListener('wheel', e => {
+      if (Math.abs(e.deltaX) < Math.abs(e.deltaY) || Math.abs(e.deltaX) < 12) return;
+      e.preventDefault();
+      const now = Date.now(); if (now < lock) return;
+      lock = now + 650; go(i + (e.deltaX > 0 ? 1 : -1));
+    }, { passive: false });
+    /* clicking a peeking slide brings it to the centre */
+    slides.forEach((s, k) => s.addEventListener('click', () => { if (!dragged && k !== i) go(k); }));
     addEventListener('resize', () => go(i));
     addEventListener('load', () => go(i));
     go(0);
