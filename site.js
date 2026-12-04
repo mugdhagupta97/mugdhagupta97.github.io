@@ -20,20 +20,13 @@
     targets.forEach(t => { t.classList.add('rv'); io.observe(t); });
   }
 
-  /* project cards: subtle tilt following the pointer + a "View" cursor */
+  /* project cards: subtle tilt following the pointer */
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (fine && !reduce) {
-    const cur = document.createElement('div');
-    cur.className = 'vcursor'; cur.textContent = 'View'; cur.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(cur);
-    let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
-    const loop = () => { cx += (tx - cx) * 0.22; cy += (ty - cy) * 0.22; cur.style.left = cx + 'px'; cur.style.top = cy + 'px'; raf = Math.abs(tx - cx) + Math.abs(ty - cy) > 0.5 ? requestAnimationFrame(loop) : 0; };
     document.querySelectorAll('.pgrid .project, .rel').forEach(card => {
       const img = card.querySelector('.p-img, .rel-img');
-      card.addEventListener('pointerenter', e => { tx = cx = e.clientX; ty = cy = e.clientY; cur.classList.add('on'); });
-      card.addEventListener('pointerleave', () => { cur.classList.remove('on'); if (img) { img.style.setProperty('--rx', '0deg'); img.style.setProperty('--ry', '0deg'); } });
+      card.addEventListener('pointerleave', () => { if (img) { img.style.setProperty('--rx', '0deg'); img.style.setProperty('--ry', '0deg'); } });
       card.addEventListener('pointermove', e => {
-        tx = e.clientX; ty = e.clientY; if (!raf) raf = requestAnimationFrame(loop);
         if (img && img.classList.contains('p-img')) {
           const r = img.getBoundingClientRect();
           const px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
