@@ -259,7 +259,7 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
   h1{font-size:40px}h3{font-size:30px}h4{font-size:24px}
   .page-favio p,.page-favio li{font-size:18px}
   .home-hero{min-height:0;padding:130px 0 40px}
-  .home-hero .hero-img{order:-1}
+  .home-hero .hero-img{margin-top:24px}
   .home-hero h2{font-size:22px}
   .pgrid{grid-template-columns:1fr}
   .p-title{font-size:26px}
@@ -376,3 +376,4 @@ p,li{color:#000}
 .ui-center .slide-ui{justify-content:center}
 .ui-center .arrows{display:none}
 @media (max-width:900px){.cap.cap-num{font-size:22px;margin-top:28px}}
+@media (max-width:900px){.home-hero{display:block;padding-top:132px;min-height:0}}
