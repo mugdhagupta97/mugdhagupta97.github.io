@@ -418,3 +418,7 @@ p,li{color:#000}
 .f-links .flip:hover{color:#000}
 
 .copy{font:400 15px/1.4 var(--ui);color:#8a8a8e!important;margin:28px 0 0;max-width:none}
+
+/* logo: name wordmark */
+.logo{font:600 21px/1 Lexend,system-ui,sans-serif;color:#000;letter-spacing:-.01em;text-shadow:none;padding:6px 2px}
+@media (max-width:600px){.logo{font-size:19px}}
