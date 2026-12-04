@@ -386,3 +386,14 @@ p,li{color:#000}
 /* all phone screens are fixed (no scrolling inside), as on UXfolio */
 .phone-screen{overflow:hidden!important}
 .phone-screen img{height:100%!important;object-fit:cover;object-position:top}
+
+/* Favio prototype links */
+.proto-cta{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;padding:8px 0}
+.proto-cta a{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;font:600 17px/1 var(--ui);text-decoration:none;transition:transform .2s,background .2s,box-shadow .2s}
+.proto-cta svg{width:15px;height:15px}
+.pbtn-main{background:#07B875;color:#fff;box-shadow:0 10px 24px -12px rgba(7,184,117,.7)}
+.pbtn-main:hover{background:#06a066;transform:translateY(-2px)}
+.pbtn-alt{background:#F2F4F6;color:#000}
+.pbtn-alt:hover{background:#e6e9ec;transform:translateY(-2px)}
+#s-be8f71{padding:40px 0 72px}
+@media (max-width:600px){.proto-cta{flex-direction:column;align-items:stretch}.proto-cta a{justify-content:center}}
