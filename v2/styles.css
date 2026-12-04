@@ -436,3 +436,8 @@ p,li{color:#000}
 /* never let full-width carousels make the page scroll sideways */
 html,body{overflow-x:clip;max-width:100%}
 @supports not (overflow:clip){body{overflow-x:hidden}}
+
+/* sliders can be dragged/swiped; side slides are clickable */
+[data-slider] .track{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+[data-slider] img{-webkit-user-drag:none}
+@media (hover:hover){.carousel .slide:not(.on){cursor:pointer}.carousel .slide:not(.on):hover{opacity:.8}[data-slider] .track{cursor:grab}[data-slider] .track:active{cursor:grabbing}}
