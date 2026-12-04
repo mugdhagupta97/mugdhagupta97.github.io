@@ -416,3 +416,5 @@ p,li{color:#000}
 .flip:hover{color:#000}
 .f-links .flip{color:#55575c}
 .f-links .flip:hover{color:#000}
+
+.copy{font:400 15px/1.4 var(--ui);color:#8a8a8e!important;margin:28px 0 0;max-width:none}
