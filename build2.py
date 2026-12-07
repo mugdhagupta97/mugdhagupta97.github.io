@@ -569,13 +569,12 @@ idx = head('Mugdha Gupta – Product Designer', 'Mugdha Gupta is a product desig
 idx += f'''<section class="sec home-hero">
   <canvas class="dotgrid" aria-hidden="true"></canvas>
   <div class="wrap"><div class="grid">
-    <div class="col v-middle hero-text" style="--s:1;--e:8">
+    <div class="col v-middle hero-text" style="--s:2;--e:12">
       <h1>Hi, I’m Mugdha Gupta</h1>
       <h2>A product designer crafting usable and delightful experiences</h2>
       <p class="hero-loc">Based in Vancouver, BC · UX/UI for web, mobile &amp; wearables</p>
       {socials(['behance', 'linkedin', 'instagram'])}
     </div>
-    <div class="col v-middle hero-img" style="--s:8;--e:13"><img src="img/{home_img}" alt="Portrait of Mugdha Gupta" width="{hw}" height="{hh}"></div>
   </div></div>
 </section>
 <section class="sec projects" id="work"><div class="wrap"><div class="sec-head"><h2>Selected work</h2></div><div class="pgrid">{cards}</div></div></section>
