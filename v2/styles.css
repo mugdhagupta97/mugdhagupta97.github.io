@@ -168,7 +168,7 @@ main > .sec:first-child:not(.sec-mainheader):not(.home-hero){padding-top:178px}
 .gal-phones .phone{max-width:300px}
 
 [data-slider]{position:relative}
-[data-slider] .track{display:flex;transition:transform .6s cubic-bezier(.22,.61,.36,1);will-change:transform}
+[data-slider] .track{display:flex;transition:transform .45s cubic-bezier(.2,.8,.2,1);will-change:transform}
 .slide-ui{display:flex;align-items:center;justify-content:space-between;margin-top:32px}
 .dots{display:flex;gap:6px;padding:6px 8px;border-radius:999px;background:#EEEEEE}
 .dots button{width:6px;height:6px;padding:0;border:0;border-radius:999px;background:#BDBDBD;cursor:pointer;transition:width .3s,background .3s}

@@ -50,44 +50,83 @@
       b.addEventListener('click', () => go(k));
       dots.appendChild(b);
     });
-    function go(k) {
-      i = (k + slides.length) % slides.length;
-      if (centred) {
-        const s = slides[i];
-        const x = s.offsetLeft + s.offsetWidth / 2 - root.clientWidth / 2;
-        track.style.transform = `translateX(${-x}px)`;
-      } else {
-        track.style.transform = `translateX(${-i * 100}%)`;
-      }
+    let x = 0;
+    const offset = k => {
+      const s = slides[k];
+      return centred ? s.offsetLeft + s.offsetWidth / 2 - root.clientWidth / 2 : s.offsetLeft;
+    };
+    const setX = v => { track.style.transform = `translate3d(${-v}px,0,0)`; };
+    function go(k, wrap = true) {
+      const n = slides.length;
+      i = wrap ? (k + n) % n : Math.max(0, Math.min(n - 1, k));
+      x = offset(i);
+      track.style.transition = '';
+      setX(x);
       slides.forEach((s, k) => s.classList.toggle('on', k === i));
       [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i));
     }
-    root.querySelector('.prev').addEventListener('click', () => go(i - 1));
-    root.querySelector('.next').addEventListener('click', () => go(i + 1));
-    /* swipe / drag (touch and mouse) */
-    let sx = null, dragged = false;
-    track.addEventListener('pointerdown', e => { sx = e.clientX; dragged = false; });
-    track.addEventListener('pointermove', e => { if (sx !== null && Math.abs(e.clientX - sx) > 8) dragged = true; });
-    const end = e => {
-      if (sx === null) return;
-      const dx = e.clientX - sx; sx = null;
-      if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1));
+    root.querySelector('.prev')?.addEventListener('click', () => go(i - 1));
+    root.querySelector('.next')?.addEventListener('click', () => go(i + 1));
+
+    /* swipe / drag: the slides follow the finger, then settle on the nearest slide */
+    let p = null, dragged = false;
+    track.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      p = { id: e.pointerId, x0: e.clientX, y0: e.clientY, axis: null, hist: [[e.timeStamp, e.clientX]] };
+      dragged = false;
+    });
+    track.addEventListener('pointermove', e => {
+      if (!p || e.pointerId !== p.id) return;
+      const dx = e.clientX - p.x0, dy = e.clientY - p.y0;
+      if (!p.axis) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+        p.axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+        if (p.axis === 'y') { p = null; return; }
+        dragged = true;
+        try { track.setPointerCapture(e.pointerId); } catch (_) {}
+        track.style.transition = 'none';
+      }
+      e.preventDefault();
+      let d = dx;
+      /* resist at the first and last slide */
+      if ((i === 0 && d > 0) || (i === slides.length - 1 && d < 0)) d *= 0.35;
+      setX(x - d);
+      p.hist.push([e.timeStamp, e.clientX]);
+      if (p.hist.length > 6) p.hist.shift();
+    }, { passive: false });
+    const release = e => {
+      if (!p || e.pointerId !== p.id) return;
+      const st = p; p = null;
+      if (st.axis !== 'x') return;
+      const dx = e.clientX - st.x0;
+      const [t0, x0] = st.hist[0];
+      const v = (e.clientX - x0) / Math.max(1, e.timeStamp - t0); /* px per ms */
+      const w = slides[i].offsetWidth;
+      let k = i;
+      if (Math.abs(v) > 0.35 || Math.abs(dx) > w * 0.2) k = i + (dx < 0 ? 1 : -1);
+      go(k, false);
     };
-    track.addEventListener('pointerup', end);
-    track.addEventListener('pointercancel', () => { sx = null; });
+    track.addEventListener('pointerup', release);
+    track.addEventListener('pointercancel', e => { if (p && e.pointerId === p.id) { p = null; go(i, false); } });
     track.addEventListener('dragstart', e => e.preventDefault());
+    /* a drag should never also count as a click */
+    track.addEventListener('click', e => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
+
     /* trackpad sideways swipe */
     let lock = 0;
     root.addEventListener('wheel', e => {
       if (Math.abs(e.deltaX) < Math.abs(e.deltaY) || Math.abs(e.deltaX) < 12) return;
       e.preventDefault();
       const now = Date.now(); if (now < lock) return;
-      lock = now + 650; go(i + (e.deltaX > 0 ? 1 : -1));
+      lock = now + 650; go(i + (e.deltaX > 0 ? 1 : -1), false);
     }, { passive: false });
     /* clicking a peeking slide brings it to the centre */
-    slides.forEach((s, k) => s.addEventListener('click', () => { if (!dragged && k !== i) go(k); }));
-    addEventListener('resize', () => go(i));
+    slides.forEach((s, k) => s.addEventListener('click', () => { if (k !== i) go(k); }));
+    /* only re-centre when the width really changes (phone address bars fire resize while scrolling) */
+    let lastW = root.clientWidth;
+    addEventListener('resize', () => { if (root.clientWidth !== lastW && !p) { lastW = root.clientWidth; go(i); } });
     addEventListener('load', () => go(i));
+    slides.forEach(s => s.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (!p) go(i); }, { once: true }); }));
     go(0);
   });
 
