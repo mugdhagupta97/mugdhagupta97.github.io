@@ -68,46 +68,61 @@
     root.querySelector('.prev')?.addEventListener('click', () => go(i - 1));
     root.querySelector('.next')?.addEventListener('click', () => go(i + 1));
 
-    /* swipe / drag: the slides follow the finger, then settle on the nearest slide */
+    /* swipe / drag: the slides follow the finger, then settle on the nearest slide.
+       Touch uses touch events (iPhone Safari cancels pointer events mid-swipe); mouse uses pointer events. */
     let p = null, dragged = false;
-    track.addEventListener('pointerdown', e => {
-      if (e.pointerType === 'mouse' && e.button !== 0) return;
-      p = { id: e.pointerId, x0: e.clientX, y0: e.clientY, axis: null, hist: [[e.timeStamp, e.clientX]] };
-      dragged = false;
-    });
-    track.addEventListener('pointermove', e => {
-      if (!p || e.pointerId !== p.id) return;
-      const dx = e.clientX - p.x0, dy = e.clientY - p.y0;
+    const start = (cx, cy, t) => { p = { x0: cx, y0: cy, axis: null, hist: [[t, cx]], last: cx }; dragged = false; };
+    const move = (cx, cy, t, e) => {
+      if (!p) return;
+      const dx = cx - p.x0, dy = cy - p.y0;
       if (!p.axis) {
         if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
         p.axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
         if (p.axis === 'y') { p = null; return; }
         dragged = true;
-        try { track.setPointerCapture(e.pointerId); } catch (_) {}
         track.style.transition = 'none';
       }
-      e.preventDefault();
+      if (e.cancelable) e.preventDefault();
       let d = dx;
       /* resist at the first and last slide */
       if ((i === 0 && d > 0) || (i === slides.length - 1 && d < 0)) d *= 0.35;
       setX(x - d);
-      p.hist.push([e.timeStamp, e.clientX]);
+      p.last = cx;
+      p.hist.push([t, cx]);
       if (p.hist.length > 6) p.hist.shift();
-    }, { passive: false });
-    const release = e => {
-      if (!p || e.pointerId !== p.id) return;
+    };
+    const end = t => {
+      if (!p) return;
       const st = p; p = null;
       if (st.axis !== 'x') return;
-      const dx = e.clientX - st.x0;
+      const dx = st.last - st.x0;
       const [t0, x0] = st.hist[0];
-      const v = (e.clientX - x0) / Math.max(1, e.timeStamp - t0); /* px per ms */
+      const v = (st.last - x0) / Math.max(1, t - t0); /* px per ms */
       const w = slides[i].offsetWidth;
       let k = i;
-      if (Math.abs(v) > 0.35 || Math.abs(dx) > w * 0.2) k = i + (dx < 0 ? 1 : -1);
+      if (Math.abs(v) > 0.3 || Math.abs(dx) > w * 0.18) k = i + (dx < 0 ? 1 : -1);
       go(k, false);
     };
-    track.addEventListener('pointerup', release);
-    track.addEventListener('pointercancel', e => { if (p && e.pointerId === p.id) { p = null; go(i, false); } });
+    const cancel = () => { if (p) { const was = p.axis; p = null; if (was === 'x') go(i, false); } };
+    /* touch */
+    track.addEventListener('touchstart', e => { if (e.touches.length === 1) start(e.touches[0].clientX, e.touches[0].clientY, e.timeStamp); else cancel(); }, { passive: true });
+    track.addEventListener('touchmove', e => { if (e.touches.length === 1) move(e.touches[0].clientX, e.touches[0].clientY, e.timeStamp, e); }, { passive: false });
+    track.addEventListener('touchend', e => end(e.timeStamp));
+    track.addEventListener('touchcancel', cancel);
+    /* mouse / pen */
+    let pid = null;
+    track.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'touch' || (e.pointerType === 'mouse' && e.button !== 0)) return;
+      pid = e.pointerId; start(e.clientX, e.clientY, e.timeStamp);
+    });
+    track.addEventListener('pointermove', e => {
+      if (e.pointerId !== pid || !p) return;
+      const was = p.axis;
+      move(e.clientX, e.clientY, e.timeStamp, e);
+      if (!was && p && p.axis === 'x') { try { track.setPointerCapture(e.pointerId); } catch (_) {} }
+    });
+    track.addEventListener('pointerup', e => { if (e.pointerId === pid) { pid = null; end(e.timeStamp); } });
+    track.addEventListener('pointercancel', e => { if (e.pointerId === pid) { pid = null; cancel(); } });
     track.addEventListener('dragstart', e => e.preventDefault());
     /* a drag should never also count as a click */
     track.addEventListener('click', e => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
