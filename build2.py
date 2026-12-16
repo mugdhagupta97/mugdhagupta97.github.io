@@ -417,6 +417,13 @@ def head(title, desc, ctx, page='default', active=''):
 <meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mugdhagupta97.github.io/og-card.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mugdha Gupta, UX/UI Designer in Vancouver">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mugdhagupta97.github.io/og-card.jpg?v=2">
 <link rel="icon" href="{ctx}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{ctx}styles.css?v={VER}">
 <style>:root{{--hf:{hfont},Lexend,system-ui,sans-serif;--bf:{bfont},system-ui,sans-serif}}</style>
@@ -590,7 +597,7 @@ abt += foot('')
 open(f'{OUT}/about.html', 'w').write(abt)
 
 # ---------------------------------------------------------------- static
-for f in ('styles.css', 'site.js', 'favicon.svg'):
+for f in ('styles.css', 'site.js', 'favicon.svg', 'og-card.jpg'):
     shutil.copy(os.path.join(SRC, 'v2', f), OUT)
 shutil.copytree(os.path.join(SRC, 'v2', 'fonts'), os.path.join(OUT, 'fonts'))
 shutil.copy(os.path.join(SRC, 'resume', 'Mugdha-Gupta-UX-UI-Designer-Resume.pdf'), os.path.join(OUT, 'resume.pdf'))
